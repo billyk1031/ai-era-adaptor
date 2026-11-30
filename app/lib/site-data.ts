@@ -46,6 +46,94 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "ai-changes-your-job-without-using-it",
+  "title": "Can AI Change Your Job Even If You Never Use It?",
+  "description": "Other people’s AI use can change what lands on your desk. Spot a new responsibility and clarify what you’re expected to check or decide.",
+  "category": "AI and Workplace Change",
+  "type": "Knowledge / Advice",
+  "date": "2026-11-30",
+  "readTime": "3 min read",
+  "intro": "Some teachers who had never used an AI chatbot took on extra work when their students started using one. Alongside marking and giving feedback, they had to work out how to respond to AI use in assignments.",
+  "profiles": [
+    "analysts"
+  ],
+  "sections": [
+    {
+      "paragraphs": [
+        [
+          "In late 2024, Anders Humlum and Emilie Vestergaard surveyed about 25,000 Danish workers across 11 occupations where AI chatbots could affect everyday tasks. About 4% of respondents who had never used a chatbot reported new work arising from the tools. Among teachers who had never used one, the figure was about 10%. The researchers found little change in recorded pay or hours linked to chatbot use in the first two years after ChatGPT’s launch. Some workers were already doing different things in those hours. ",
+          {
+            "text": "Read the researchers’ account at Brookings",
+            "href": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/"
+          },
+          "."
+        ],
+        "If you’re wondering whether something similar is happening in your job, look at what other people now send you and what they expect you to do with it."
+      ]
+    },
+    {
+      "heading": "What are you being asked to check now?",
+      "paragraphs": [
+        "Imagine you check the figures in a monthly customer service report. You compare them with the dashboard and pass them to the service lead. She writes the commentary and explains any unusual changes to your manager. If the manager wants to know why customers waited longer, he asks her.",
+        "Then your reporting team starts using AI to draft the commentary from the dashboard. The figures and explanations now come to you together, and your manager asks you to sign off the whole report. One month, the figures show that customers waited longer and the commentary blames staff shortages. Your manager is about to decide where to put extra staff next month.",
+        "The waiting-time figure matches the dashboard. To check the explanation, you ask the service lead what happened. She tells you the team took over cases from another queue that had already been waiting days for a reply. You check when those cases first came in and compare waiting times for new requests across the two months. New requests were answered about as quickly as the month before. You agree with the service lead to show the transferred cases separately so your manager can see what drove the rise.",
+        [
+          "You used to sign off the figures. Now you’re also being asked to investigate what caused them to change and stand behind the explanation. That’s a different responsibility, and it draws on the judgement ",
+          {
+            "text": "Analysts",
+            "href": "/profiles/analysts/"
+          },
+          " bring to decisions about what the figures mean."
+        ]
+      ]
+    },
+    {
+      "heading": "Make the extra work visible",
+      "paragraphs": [
+        "If a request like this keeps coming back, bring one example to your next conversation with the person who relies on your work. Say what you used to check, what you’re now being asked to confirm and what you needed to find out. If the extra work is squeezing another duty, ask which should take priority.",
+        [
+          "For a broader look at where your work is changing, try the ",
+          {
+            "text": "20-minute task audit",
+            "href": "/blog/how-ai-is-changing-everyday-work/"
+          },
+          ". If you already know where the extra work is arriving, start with the next handover. Here’s how you could ask for what you need in the reporting example."
+        ],
+        "“I can still check the figures against the dashboard. If I’m also signing off the explanations, can we agree who’ll check what happened with the service team before the report comes to me?”"
+      ]
+    },
+    {
+      "heading": "Source",
+      "bullets": [
+        [
+          "Anders Humlum and Emilie Vestergaard, ",
+          {
+            "text": "Still Waters, Rapid Currents: Early Labor Market Transformation Under Generative AI",
+            "href": "https://www.brookings.edu/articles/still-waters-rapid-currents-early-labor-market-transformation-under-generative-ai/"
+          },
+          ", Brookings, 6 October 2026. See also the ",
+          {
+            "text": "underlying NBER working paper",
+            "href": "https://www.nber.org/papers/w33777"
+          },
+          ", revised March 2026."
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "how-ai-is-changing-everyday-work",
+    "where-work-goes-when-ai-speeds-up-a-task"
+  ],
+  "heroImage": {
+    "src": "/human-skills-value.webp",
+    "alt": "Three colleagues at a table discussing a document",
+    "width": 1594,
+    "height": 986
+  }
+},
+
+{
   "slug": "ai-assisted-work-promotion",
   "title": "Your Employer Encourages AI. Will AI-Assisted Work Count Towards Promotion?",
   "description": "Preparing for promotion? Show what AI helped with, which decisions you made and how your work demonstrates readiness for more responsibility.",
