@@ -45,6 +45,90 @@ export const categories = [
 ] as const;
 
 export const articles: Article[] = [
+  {
+  "slug": "when-ai-produces-more-can-your-team-finish-more",
+  "title": "When AI Produces More, Can Your Team Finish More?",
+  "description": "When AI produces drafts faster than people can approve them, find the review bottleneck and test whether a redesigned workflow helps the team finish more.",
+  "category": "AI and Workplace Change",
+  "type": "Knowledge / Advice",
+  "date": "2026-12-01",
+  "readTime": "4 min read",
+  "intro": "AI can produce drafts faster than a team can check and approve them. When more work arrives at review than people can clear, the queue grows. A manager who sees output rising may expect more work to reach customers each week. The people checking it may already be staying late to keep deliveries on schedule.",
+  "profiles": [],
+  "sections": [
+    {
+      "paragraphs": [
+        [
+          "In LeadDev’s 2026 survey of 377 engineers and engineering leaders, half said the number of proposed code changes per developer rose by at least 25% after their organisation adopted AI coding tools. The report says that “45% of respondents say code review capacity has become the biggest bottleneck in their software delivery process since AI adoption.” ",
+          {
+            "text": "LeadDev, The AI Code Review Report 2026, p. 8",
+            "href": "https://leaddev.com/wp-content/uploads/2026/11/FINALL-AI-Code-Review-Report-2026.pdf#page=8"
+          },
+          "."
+        ],
+        "My view is that the team should use the time AI frees up to improve the step that limits what it can deliver. If that step is review, find out what makes a decision take so long. Then change what arrives for review, who can make the decision or how much time they have to make it."
+      ]
+    },
+    {
+      "heading": "Find out why work is waiting",
+      "paragraphs": [
+        [
+          "Pick one recurring workflow and agree what counts as finished. If the work is a customer claim, completion means the customer has received a decision. Count how many cases reach that point in a week and look at where the open ones are waiting. That gives you the flow rate for the whole process and shows where to investigate. ",
+          {
+            "text": "See how to trace where work goes when AI speeds up one step",
+            "href": "/blog/where-work-goes-when-ai-speeds-up-a-task/"
+          },
+          "."
+        ],
+        "Look at a few cases that have been waiting and talk to the people who clear them. Are they chasing evidence they need to check the AI’s recommendation? Are straightforward cases waiting for the same specialist as disputed ones? Or are reviewers running out of time even when cases arrive ready for a decision? Each calls for a different change."
+      ]
+    },
+    {
+      "heading": "Make it easier for work to get through review",
+      "bullets": [
+        "Give reviewers the evidence they need. If they spend time searching for records or sending drafts back, change the handover. Link the source records when a case is opened and give the AI the same evidence the reviewer will use. Ask for the relevant records to appear alongside the recommendation. When a required record is missing, send the case to someone who can obtain it before it joins the approval queue. Check whether assembling evidence this way reduces the total time people spend gathering and checking it.",
+        "Give routine decisions a clear path. If one specialist handles every case, agree which decisions trained colleagues can make under existing rules. Set out the checks they must complete and the conditions that require escalation. Keep the specialist available for cases where the evidence conflicts, the rules are unclear or the consequences warrant closer review.",
+        "Use some of the saved time where it helps delivery. If cases are ready, decision rights are clear and review still falls behind, consider using part of the time freed up by drafting to train another reviewer or protect time for existing reviewers. Feed work into review at a pace the team can handle while you make the change and keep track of what is waiting upstream."
+      ]
+    },
+    {
+      "paragraphs": [
+        "Imagine a wholesaler using AI to draft recommendations on claims for missing goods. It prepares 100 recommendations a week, up from 80, while staff still resolve about 80. Reviewers often have to find the signed delivery note before they can tell whether a box was missing or due in a separate shipment. The team changes how it takes in claims so the order and delivery note are linked before drafting. Authorised staff can then check and decide straightforward claims with the records in front of them. A specialist takes cases where the delivery note conflicts with what the customer was promised. The trial tests whether fewer searches and fewer routine cases in the specialist’s queue give the team time to resolve more claims."
+      ]
+    },
+    {
+      "heading": "Check what the change delivers",
+      "paragraphs": [
+        "Compare a few weeks of similar demand, case mix and staffing. Track completed work per week, how long people wait, how many decisions need correcting and total staff hours, including overtime. Look at open cases from the moment they come in so that waiting for evidence still counts.",
+        "Raise the delivery target once the team consistently finishes more work within normal hours and quality holds. If the changes free staff time but a queue now forms at another step, use the same checks there before sending more work through the process."
+      ]
+    },
+    {
+      "heading": "Source",
+      "bullets": [
+        [
+          "LeadDev, ",
+          {
+            "text": "The AI Code Review Report 2026",
+            "href": "https://leaddev.com/wp-content/uploads/2026/11/FINALL-AI-Code-Review-Report-2026.pdf"
+          },
+          ", November 2026. See the delivery bottleneck section and methodology."
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "where-work-goes-when-ai-speeds-up-a-task",
+    "realistic-expectations-ai-productivity"
+  ],
+  "heroImage": {
+    "src": "/everyday-work-audit.webp",
+    "alt": "A professional sketches a workflow diagram beside a laptop",
+    "width": 1594,
+    "height": 986
+  }
+},
+
 {
   "slug": "ai-changes-your-job-without-using-it",
   "title": "Can AI Change Your Job Even If You Never Use It?",
