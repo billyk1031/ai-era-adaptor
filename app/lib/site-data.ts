@@ -45,6 +45,63 @@ export const categories = [
 ] as const;
 
 export const articles: Article[] = [
+{
+  "slug": "agree-ai-human-responsibility-at-work",
+  "title": "Before AI Changes Your Work, What Should Workers Ask to Put in Writing?",
+  "description": "Agree where AI can assist and which decisions people own before a workplace pilot starts. A newsroom example shows why the boundary matters and when to revisit it.",
+  "category": "AI Policy, Risk and Workplace Culture",
+  "type": "Opinion",
+  "date": "2026-12-03",
+  "readTime": "2 min read",
+  "intro": [
+    "In 2025, editorial and publishing staff at The New Republic ratified a contract that drew a line around how they could use generative AI. According to the NewsGuild, staff covered by the agreement could use AI to assist with editorial work, while people would remain responsible for creating it in the first place. ",
+    {
+      "text": "Read the NewsGuild’s account",
+      "href": "https://newsguild.org/guild-members-are-winning-strong-protections-from-employer-pushed-ai/"
+    },
+    "."
+  ],
+  "profiles": [],
+  "sections": [
+    {
+      "paragraphs": [
+        [
+          "The clause is one example of what workers have secured through collective bargaining. In a brief published on 30 November 2026, the US Economic Policy Institute describes agreements on advance notice, retraining and limits on monitoring. ",
+          {
+            "text": "Read the Economic Policy Institute brief",
+            "href": "https://www.epi.org/publication/strengthening-collective-bargaining-to-protect-workers-from-ai/"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "heading": "Why the boundary matters",
+      "paragraphs": [
+        "If your team is about to try AI, I’d agree who makes the first judgement that shapes the work. When the pilot brief says only that a person will review the result, that person may first see the work after AI has already decided what to include and how to frame it.",
+        "Think about a story due by the end of the day. A reporter might have time to check every claim in the draft. Finding out what was left out could take another interview. If the gap goes unnoticed, the story can give readers a misleading picture even when every claim in it is accurate. If the reporter catches the gap late, the team may have to reopen work it thought was nearly finished."
+      ]
+    },
+    {
+      "heading": "Agree the boundary before the pilot",
+      "paragraphs": [
+        "Discuss one proposed use with the people who do the work. Ask which decision needs their judgement before the work can move on. Put that decision and the permitted AI task in the pilot brief. Agree it once so people can use AI within that scope during the pilot. Revisit it when a proposed change would shift who makes the decision.",
+        "Imagine an editor proposes using AI to turn interview notes into first drafts. The reporters explain that choosing the angle helps them decide which leads to follow up. They want to make that choice while they are still reporting. They agree with the editor that AI can organise interview notes and flag related passages. The reporter chooses the angle and writes the first draft. They write that division into the pilot brief. If the editor later wants AI to draft a story, the team will discuss that change first.",
+        "If you’re discussing an AI pilot with your manager or staff representative, bring one piece of work you know well. Ask, “What can AI do here, which decision should stay with the person doing the work, and what change would bring us back to discuss it?” Ask for the answer to go in the pilot brief. That gives everyone something to refer to when the next use is proposed."
+      ]
+    }
+  ],
+  "related": [
+    "how-employers-should-talk-about-ai",
+    "staff-challenge-ai-decisions-work"
+  ],
+  "heroImage": {
+    "src": "/employers-ai-conversation.webp",
+    "alt": "Four colleagues discussing their work beside a whiteboard",
+    "width": 1594,
+    "height": 986
+  }
+},
   {
   "slug": "when-ai-produces-more-can-your-team-finish-more",
   "title": "When AI Produces More, Can Your Team Finish More?",
