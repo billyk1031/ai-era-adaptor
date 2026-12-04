@@ -46,6 +46,74 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "output-creators-add-value-with-ai",
+  "title": "How Can Output Creators Add Value When AI Produces Good Work Quickly?",
+  "description": "When AI can produce polished creative work quickly, see how writers, designers and art directors can show what their judgement changes for the audience.",
+  "category": "AI Job News and Current Affairs",
+  "type": "News reflection",
+  "date": "2026-12-04",
+  "readTime": "3 min read",
+  "intro": "Beijing comedian Jin Yu once spent weeks making his AI videos look more realistic. Then a new model made it easier to get a similar result. In its 3 December report on AI and entertainment in China, the Associated Press describes a different problem Jin still has to solve. His virtual performer can deliver his material, but stressing the wrong word or holding a pause too long can make the joke fall flat.",
+  "profiles": [
+    "output-creators"
+  ],
+  "sections": [
+    {
+      "paragraphs": [
+        [
+          "The same report describes a Beijing music studio that shifted to producing virtual singers and laid off about half its staff. The team that remained still selected tracks for refinement and decided how to present the performers on different platforms. ",
+          {
+            "text": "Read the Associated Press report",
+            "href": "https://apnews.com/article/china-ai-entertainment-creators-4b82f29ade9183351204c32c98bfea09"
+          },
+          "."
+        ],
+        "When a client or an in-house team can generate polished material, they have a real alternative to commissioning some of the production work.",
+        [
+          "For writers, designers and other ",
+          {
+            "text": "Output Creators",
+            "href": "/profiles/output-creators/"
+          },
+          ", I’d make the creative judgement behind the work part of what people hire you for. Jin can hear where a pause gives the audience time to guess the punchline. A good editor or designer makes comparable decisions about what people notice first, what they believe and what they remember. When AI makes it cheap to produce several convincing versions, the creator can use them to test a decision that affects the result."
+        ]
+      ]
+    },
+    {
+      "heading": "Make the promise visible",
+      "paragraphs": [
+        "Imagine a retailer launching a coat repair service. Its marketing team uses AI to produce several elegant ads. They show beautifully restored coats and promise to make a favourite coat look new again. The point is easy to grasp, but the repair team says some mends will remain visible. The ads could win bookings by promising a finish the service can only sometimes deliver.",
+        "An art director looks at photos from actual repairs. The most convincing detail is the way a worn cuff keeps the shape and colour of the rest of the coat after the fabric is repaired. She photographs the same cuff before and after, in the same light. She leaves the stitch line visible and puts the two close-ups side by side. For the short video, she holds the shot long enough to see how the cuff bends when someone puts the coat on. The copy invites customers to keep wearing a coat they already love. Each decision helps the customer picture a repair on their own coat.",
+        "She uses the AI mock-ups to try different layouts and openings. Before committing to one, she shows a few customers two treatments and asks what they think their own repair would look like. If people still expect every mend to disappear, she changes the image or wording before the campaign goes out. After launch, the retailer can watch for bookings that turn into repairs and for enquiries from customers who expected a different finish."
+      ]
+    },
+    {
+      "heading": "Show what your judgement changed",
+      "paragraphs": [
+        "Bring one creative decision into the discussion when you present the work. Show the two versions, explain the expectation each creates and share what you learned from the people who saw them. If you manage a creative team, give the creator access to real work samples and customer feedback while there is still time to change the direction.",
+        [
+          "The next time you ",
+          {
+            "text": "choose a skill to practise",
+            "href": "/blog/which-ai-skill-learn-next-role/"
+          },
+          ", start with a decision like that. It might be which image makes a claim believable, which line gives an offer its character or where a story needs a beat to land. The evidence you want is a change in what the audience understands, expects or does."
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "which-human-skills-become-more-valuable",
+    "ai-freelance-services-personal-swot"
+  ],
+  "heroImage": {
+    "src": "/work-profiles/output-creators.jpg",
+    "alt": "Illustrated design desk with storyboards, layout sketches and colour swatches",
+    "width": 1254,
+    "height": 1254
+  }
+},
+{
   "slug": "agree-ai-human-responsibility-at-work",
   "title": "Before AI Changes Your Work, What Should Workers Ask to Put in Writing?",
   "description": "Agree where AI can assist and which decisions people own before a workplace pilot starts. A newsroom example shows why the boundary matters and when to revisit it.",
