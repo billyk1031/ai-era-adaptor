@@ -1,7 +1,7 @@
 import { articles, categories, profiles, siteConfig } from './site-data.ts';
 import { additionalPersonas } from './personas.ts';
 
-const corePaths = ['', 'framework', 'start', 'examples', 'examples/aisha', 'profiles', 'book', 'faq', 'about', 'blog', 'privacy', 'disclaimer'];
+const corePaths = ['', 'framework', 'start', 'start/task-audit', 'examples', 'examples/aisha', 'profiles', 'book', 'faq', 'about', 'blog', 'privacy', 'disclaimer'];
 
 export function getSitemapPaths() {
   return [

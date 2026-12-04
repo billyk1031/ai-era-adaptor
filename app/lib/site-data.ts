@@ -32,9 +32,16 @@ export const profiles: Profile[] = [
 ];
 
 export type ArticleParagraph = string | (string | { text: string; href: string })[];
-export type ArticleSection = { heading?: string; paragraphs?: ArticleParagraph[]; bullets?: ArticleParagraph[] };
+export type ArticleSection = {
+  heading?: string;
+  paragraphs?: ArticleParagraph[];
+  bullets?: ArticleParagraph[];
+  steps?: ArticleParagraph[];
+  callout?: boolean;
+  table?: { caption: string; columns: string[]; rows: ArticleParagraph[][] };
+};
 export type ArticleSource = { title: string; url: string; date: string };
-export type Article = { slug: string; title: string; description: string; category: string; type: 'Knowledge / Advice' | 'Coaching' | 'News reflection' | 'Explainer' | 'Advice' | 'Analysis' | 'Opinion' | 'Workplace guide'; date: string; updatedDate?: string; readTime: string; intro: ArticleParagraph; profiles: ProfileSlug[]; sections: ArticleSection[]; related: string[]; heroImage?: { src: string; alt: string; width: number; height: number }; sources?: ArticleSource[]; sourceNote?: string };
+export type Article = { slug: string; title: string; description: string; category: string; type: 'Knowledge / Advice' | 'Coaching' | 'News reflection' | 'Explainer' | 'Advice' | 'Analysis' | 'Opinion' | 'Workplace guide'; date: string; updatedDate?: string; updateNote?: string; readTime: string; intro: ArticleParagraph; profiles: ProfileSlug[]; sections: ArticleSection[]; related: string[]; heroImage?: { src: string; alt: string; width: number; height: number }; sources?: ArticleSource[]; sourceNote?: string };
 
 export const categories = [
   { name: 'AI and Workplace Change', slug: 'ai-and-workplace-change', description: 'How AI changes tasks, roles, workflows, and expectations at work.' },
@@ -184,6 +191,18 @@ export const articles: Article[] = [
     {
       "paragraphs": [
         [
+          "If you are still finding where work starts waiting, first ",
+          {
+            "text": "trace one workflow from request to completion",
+            "href": "/blog/where-work-goes-when-ai-speeds-up-a-task/"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "paragraphs": [
+        [
           "In LeadDev’s 2026 survey of 377 engineers and engineering leaders, half said the number of proposed code changes per developer rose by at least 25% after their organisation adopted AI coding tools. The report says that “45% of respondents say code review capacity has become the biggest bottleneck in their software delivery process since AI adoption.” ",
           {
             "text": "LeadDev, The AI Code Review Report 2026, p. 8",
@@ -251,7 +270,9 @@ export const articles: Article[] = [
     "alt": "A professional sketches a workflow diagram beside a laptop",
     "width": 1594,
     "height": 986
-  }
+  },
+  "updatedDate": "2026-12-04",
+  "updateNote": "Linked to the guide for measuring work from request to completion."
 },
 
 {
@@ -492,10 +513,10 @@ export const articles: Article[] = [
   "date": "2026-11-24",
   "readTime": "4 min read",
   "heroImage": {
-    "src": "/job-risk-reflection.webp",
-    "alt": "Illustration of a person with a notebook standing where a path divides",
-    "width": 1594,
-    "height": 987
+    "src": "/blog/ai-skills-cv-hero.webp",
+    "alt": "A job applicant compares a CV draft with notes from a work project",
+    "width": 1440,
+    "height": 901
   },
   "intro": "The job sounds like a good fit until you reach ‘AI skills desirable’. If you meet the main requirements, use the advertised duties to decide what to put on your CV. A good example of how you’ve done similar work gives the employer something concrete to assess.",
   "profiles": [
@@ -534,8 +555,13 @@ export const articles: Article[] = [
         ],
         "You worked with the service team to trial confirming delivery windows a day earlier and tracked how often customers chased an update. Calls asking for an update were 40% lower per order during the two-week trial than in the previous two weeks.",
         "Lead with that result on your CV, then show how you got there."
-      ],
-      "bullets": [
+      ]
+    },
+    {
+      "callout": true,
+      "heading": "A CV line you can adapt",
+      "paragraphs": [
+        "Lead with what changed and quantify it if you can explain the measure. Name what AI helped with, what you checked or decided, and who benefited.",
         "Helped reduce delivery update calls per order by 40% in a two-week trial. Used AI to group customer feedback, checked it against order records and worked with the service team to confirm delivery windows earlier."
       ]
     },
@@ -543,7 +569,14 @@ export const articles: Article[] = [
       "paragraphs": [
         "Use a figure you can explain if asked how you measured it. If you only tracked the change you delivered, describe that. For example, you might have introduced earlier confirmations on one delivery route while the team was still collecting call data.",
         "If you’re writing a cover letter, use the same example to explain what led you to make the change. ‘Your team is looking for someone who can turn customer feedback into service improvements. When I checked an AI-assisted analysis against order records, I found that customers were chasing updates even when deliveries were on time. I worked with the service team to send confirmations earlier and tracked how often customers still needed to call.’",
-        "If your closest example involved no AI, use it for the duty it demonstrates. You might show how you checked an apparent pattern in customer feedback before recommending a change. If you’ve only used AI on a practice project, describe it as a practice project and be specific about what you did with it."
+        [
+          "If your closest example involved no AI, use it for the duty it demonstrates. You might show how you checked an apparent pattern in customer feedback before recommending a change. If you’ve only used AI on a ",
+          {
+            "text": "practice project",
+            "href": "/blog/which-ai-skill-learn-next-role/"
+          },
+          ", describe it as a practice project and be specific about what you did with it."
+        ]
       ]
     },
     {
@@ -572,7 +605,9 @@ export const articles: Article[] = [
       "url": "https://mn.gov/deed/newscenter/publications/trends/september-2026/ai-job-postings.jsp",
       "date": "Minnesota Department of Employment and Economic Development, September 2026"
     }
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Made the CV structure and worked example easier to find."
 },
 
 {
@@ -649,6 +684,32 @@ export const articles: Article[] = [
       "paragraphs": [
         "Choose one change the evidence supports. Agree with the people doing the work what you expect to improve and what you’ll check after the next few comparable cycles."
       ]
+    },
+    {
+      "heading": "Use what you find to decide what to change",
+      "bullets": [
+        [
+          {
+            "text": "Find the review bottleneck",
+            "href": "/blog/when-ai-produces-more-can-your-team-finish-more/"
+          },
+          " if more drafts are waiting for a check or approval."
+        ],
+        [
+          {
+            "text": "Check what capacity the team needs to keep",
+            "href": "/blog/ai-savings-staffing-and-team-capability/"
+          },
+          " before booking the saving against staffing."
+        ],
+        [
+          {
+            "text": "Decide what to do with time the team has saved",
+            "href": "/blog/where-does-ai-saved-time-go/"
+          },
+          " once the work is getting through faster."
+        ]
+      ]
     }
   ],
   "related": [
@@ -661,7 +722,9 @@ export const articles: Article[] = [
       "url": "https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx",
       "date": "16 November 2026"
     }
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Added next steps for review queues, staffing and deciding how to use any time saved."
 },
 {
   "slug": "when-workplace-ai-starts-getting-things-wrong",
@@ -736,13 +799,33 @@ export const articles: Article[] = [
           ". See whether the corrections reach someone who can connect them and get the workflow changed. If the reports never come together, agree where reviewers should flag the issue and who will look across cases. After a fix, try fresh cases that could expose the same mistake and keep checking the drafts staff see in daily work. If the error turns up again, use that case to find what the fix missed."
         ]
       ]
+    },
+    {
+      "callout": true,
+      "heading": "Agree who does what when AI gets it wrong",
+      "bullets": [
+        "Name who can pause the affected workflow and how the work will continue.",
+        "Choose who reviews corrections across cases for a recurring error.",
+        "Agree who can change the workflow and how they’ll test the fix."
+      ],
+      "paragraphs": [
+        [
+          {
+            "text": "Decide who can pause the workflow while the team investigates",
+            "href": "/blog/when-ai-goes-wrong-who-can-pause-it/"
+          },
+          "."
+        ]
+      ]
     }
   ],
   "related": [
     "staff-challenge-ai-decisions-work",
     "ai-policy-staff-can-apply",
     "how-employers-should-talk-about-ai"
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Added a short checklist and linked to its companion guide."
 },
 {
   "slug": "ai-savings-staffing-and-team-capability",
@@ -755,6 +838,18 @@ export const articles: Article[] = [
   "intro": "When AI saves a team time, leaving a vacancy unfilled can look like a straightforward saving. I’d make that decision only after seeing how the team handles a busy period and how it will prepare more people to take on the harder work. Both are easier to address while there are still hours in the staffing plan to do something about them.",
   "profiles": [],
   "sections": [
+    {
+      "paragraphs": [
+        [
+          "Before counting a saving against staffing, ",
+          {
+            "text": "trace one workflow from request to completion",
+            "href": "/blog/where-work-goes-when-ai-speeds-up-a-task/"
+          },
+          "."
+        ]
+      ]
+    },
     {
       "paragraphs": [
         [
@@ -800,7 +895,9 @@ export const articles: Article[] = [
     "alt": "Four colleagues in discussion beside a whiteboard",
     "width": 1594,
     "height": 986
-  }
+  },
+  "updatedDate": "2026-12-04",
+  "updateNote": "Linked to the guide for measuring work from request to completion."
 },
 {
   "slug": "ai-writing-pilot-helpfulness-quality",
@@ -882,7 +979,7 @@ export const articles: Article[] = [
   "type": "Coaching",
   "date": "2026-11-17",
   "readTime": "3 min read",
-  "intro": "After losing a job, you might find that the skill you were hired for is still useful, but employers now expect it as part of a wider role. A company that once paid someone to write product emails might expect its marketing team to draft them with AI. What could you do with the experience you already have if you paired it with a skill employers need?",
+  "intro": "If you’ve lost a job in which AI now does part of the work, look for vacancies that still need the skill you were hired for as part of a wider role. A company that once hired someone to write product emails might now draft them with AI. It may still need someone who understands why customers stop using the product and can improve what happens next.",
   "profiles": [
     "output-creators"
   ],
@@ -938,6 +1035,23 @@ export const articles: Article[] = [
         "If the same gap keeps showing up in roles you want, check what level of skill employers ask for. A copywriter who has watched customers struggle through setup might learn to run a short user interview. If the vacancy requires years of experience running customer training, look for an opening where your skills meet more of what the employer needs today. If an advert leaves that distinction open, ask about a recent project at the first hiring conversation.",
         "Use what you find to choose a vacancy you can make a credible case for now, or a specific skill to build because it would let you do work you can see employers are seeking."
       ]
+    },
+    {
+      "paragraphs": [
+        [
+          "If you want to check how demand for the wider role may be changing, ",
+          {
+            "text": "look for signs in the work and the people who rely on it",
+            "href": "/blog/will-ai-replace-my-job/"
+          },
+          ". Once you have a role in mind, ",
+          {
+            "text": "choose a small project to practise the additional skill",
+            "href": "/blog/which-ai-skill-learn-next-role/"
+          },
+          "."
+        ]
+      ]
     }
   ],
   "related": [
@@ -951,7 +1065,9 @@ export const articles: Article[] = [
       "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai",
       "date": "Federal Reserve Bank of Cleveland, 9 November 2026"
     }
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Made the starting point for jobseekers clearer and linked to practical next steps."
 },
 
 {
@@ -1565,6 +1681,18 @@ export const articles: Article[] = [
   "profiles": [],
   "sections": [
     {
+      "paragraphs": [
+        [
+          "This guide is about what to teach. For help making time to use it, see ",
+          {
+            "text": "how to set up a two-week practice loop",
+            "href": "/blog/ai-training-time-practise-work/"
+          },
+          "."
+        ]
+      ]
+    },
+    {
       "heading": "A wider view of AI capability",
       "paragraphs": [
         [
@@ -1626,6 +1754,23 @@ export const articles: Article[] = [
           ", including time for questions and feedback. Revisit the training when the tool, its access or the task changes."
         ]
       ]
+    },
+    {
+      "paragraphs": [
+        [
+          "For your own learning, start by ",
+          {
+            "text": "choosing a skill for a result you want to produce",
+            "href": "/blog/which-ai-skill-learn-next-role/"
+          },
+          ". The ",
+          {
+            "text": "ADAPTOR framework",
+            "href": "/framework/"
+          },
+          " can help you connect that result to your wider work and goals."
+        ]
+      ]
     }
   ],
   "sources": [
@@ -1649,7 +1794,9 @@ export const articles: Article[] = [
     "alt": "Four colleagues discussing a workplace topic beside a whiteboard",
     "width": 1594,
     "height": 986
-  }
+  },
+  "updatedDate": "2026-12-04",
+  "updateNote": "Clarified the focus on what to teach and linked to a practice plan."
 },
 
 {
@@ -2360,6 +2507,17 @@ export const articles: Article[] = [
   },
   "sections": [
     {
+      "callout": true,
+      "heading": "Five questions you can take into the interview",
+      "steps": [
+        "How does the team use AI in this role, and could you walk me through a recent assignment where it made a difference?",
+        "When AI contributes to the work, which decisions would I own, and where would I need someone else’s agreement?",
+        "As the team has introduced AI, how have you changed delivery expectations and allowed for checking or improving the workflow?",
+        "Which capabilities would you expect me to develop over the next year as AI changes the work, and how would you support that?",
+        "How do people here handle disagreement about an AI recommendation?"
+      ]
+    },
+    {
       "heading": "Start with the work you want to grow into",
       "paragraphs": [
         [
@@ -2442,6 +2600,18 @@ export const articles: Article[] = [
           " offers a starting point. You will know the conversation helped if you can explain how the opportunity fits your goals and what you still need to find out."
         ]
       ]
+    },
+    {
+      "paragraphs": [
+        [
+          "If you are still preparing the application, see ",
+          {
+            "text": "how to show relevant AI experience on your CV",
+            "href": "/blog/should-you-apply-job-advert-ai-skills/"
+          },
+          "."
+        ]
+      ]
     }
   ],
   "related": [
@@ -2455,7 +2625,9 @@ export const articles: Article[] = [
       "url": "https://www.ziprecruiter-research.org/economic-insights-research/2026-ai-worker-report",
       "date": "26 October 2026"
     }
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Collected the five interview questions in one place and linked to the CV example."
 },
 
 {
@@ -2821,6 +2993,20 @@ export const articles: Article[] = [
   "intro": "If AI can do beginner tasks faster and more cheaply, a business has a reason to hire fewer beginners. Anthropic’s latest employment report brings that pressure into focus. Less experienced people need ways to respond before they have a first role. Employers need to decide whether developing junior staff can produce a better return than relying on AI and experienced people alone.",
   "sections": [
     {
+      "callout": true,
+      "heading": "What to look for in your own work",
+      "paragraphs": [
+        [
+          "If vacancies expect experience you haven’t had the chance to gain yet, look for a small project that gives you something to show and explain. ",
+          {
+            "text": "Choose a project that builds a skill the role needs",
+            "href": "/blog/which-ai-skill-learn-next-role/"
+          },
+          "."
+        ]
+      ]
+    },
+    {
       "heading": "What Anthropic reported on 16 October",
       "paragraphs": [
         [
@@ -2909,7 +3095,9 @@ export const articles: Article[] = [
   "related": [
     "ai-answer-learning-work",
     "show-your-value-ai-assisted-developer"
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Added a starting point for readers who need evidence of what they can do."
 },
 
 {
@@ -3241,6 +3429,24 @@ export const articles: Article[] = [
           ". For a workflow already in use, the next useful step is to make the pause and recovery route clear enough that the person who spots a problem can set it in motion."
         ]
       ]
+    },
+    {
+      "callout": true,
+      "heading": "Agree who does what when AI gets it wrong",
+      "bullets": [
+        "Name who can pause the affected workflow and how the work will continue.",
+        "Choose who reviews corrections across cases for a recurring error.",
+        "Agree who can change the workflow and how they’ll test the fix."
+      ],
+      "paragraphs": [
+        [
+          {
+            "text": "See how to spot the same error across several cases",
+            "href": "/blog/when-workplace-ai-starts-getting-things-wrong/"
+          },
+          "."
+        ]
+      ]
     }
   ],
   "related": [
@@ -3259,7 +3465,9 @@ export const articles: Article[] = [
       "url": "https://airc.nist.gov/airmf-resources/playbook/manage/",
       "date": "accessed 16 October 2026"
     }
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Added a short checklist and linked to its companion guide."
 },
 
 {
@@ -3408,6 +3616,20 @@ export const articles: Article[] = [
   ],
   "sections": [
     {
+      "callout": true,
+      "heading": "What to look for in your own work",
+      "paragraphs": [
+        [
+          "When an employer changes strategy, check which results the business will still pay people to deliver. ",
+          {
+            "text": "Assess what that could mean for demand for your work",
+            "href": "/blog/will-ai-replace-my-job/"
+          },
+          "."
+        ]
+      ]
+    },
+    {
       "heading": "What HubSpot announced",
       "paragraphs": [
         "In her message to staff, chief executive Yamini Rangan described a shift from providing software that helps customers grow to delivering outcomes for them with AI. The company plans to organise product teams around customer outcomes, reduce management layers and give teams clearer ownership.",
@@ -3512,7 +3734,9 @@ export const articles: Article[] = [
   "related": [
     "microsoft-2026-job-cuts-ai-question",
     "will-ai-replace-my-job"
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Added the lasting lesson for readers assessing changes to their own work."
 },
 
 {
@@ -3591,6 +3815,48 @@ export const articles: Article[] = [
       ]
     },
     {
+      "table": {
+        "caption": "Choose a project that lets you check your work",
+        "columns": [
+          "Work Profile",
+          "Skill to practise",
+          "Small project and check"
+        ],
+        "rows": [
+          [
+            [
+              {
+                "text": "Analysts",
+                "href": "/profiles/analysts/"
+              }
+            ],
+            "Check AI analysis against source records.",
+            "Group customer feedback and verify a sample against the original comments."
+          ],
+          [
+            [
+              {
+                "text": "Output Creators",
+                "href": "/profiles/output-creators/"
+              }
+            ],
+            "Brief AI and edit a draft for a specific audience.",
+            "Make an event page and FAQ. Ask a reader to find the booking details and explain what they expect."
+          ],
+          [
+            [
+              {
+                "text": "Relationship Workers",
+                "href": "/profiles/relationship-workers/"
+              }
+            ],
+            "Review an AI-assisted account summary before acting on it.",
+            "Use a permitted practice case and check the draft against the customer’s actual priorities and commitments."
+          ]
+        ]
+      }
+    },
+    {
       "heading": "A side project makes the skill concrete",
       "paragraphs": [
         "As a hypothetical example, imagine a marketing assistant who wants to move into a content role. She also runs occasional weekend drawing workshops. For her next workshop, she decides to make an event page, a short FAQ and two social posts using AI assistance.",
@@ -3652,7 +3918,8 @@ export const articles: Article[] = [
     "ai-training-time-practise-work",
     "show-your-value-ai-assisted-developer"
   ],
-  "updatedDate": "2026-11-09"
+  "updatedDate": "2026-12-04",
+  "updateNote": "Added example practice projects and ways to check the results."
 },
 
 {
@@ -3757,6 +4024,18 @@ export const articles: Article[] = [
             "href": "/blog/how-ai-is-changing-everyday-work/"
           },
           " offers a starting point."
+        ]
+      ]
+    },
+    {
+      "paragraphs": [
+        [
+          "If that first workflow works reliably, ",
+          {
+            "text": "check what needs to be in place before adding more agents",
+            "href": "/blog/scaling-ai-agents-at-work/"
+          },
+          "."
         ]
       ]
     }
@@ -4274,7 +4553,9 @@ export const articles: Article[] = [
 
 {
   "slug": "where-does-ai-saved-time-go",
-  profiles: ["output-creators"],
+  "profiles": [
+    "output-creators"
+  ],
   "title": "AI Saves Time at Work. Who Decides What Happens Next?",
   "description": "Faster AI drafts can lead to better work or simply more work. Agree how to use the capacity gained before raising workload expectations.",
   "category": "AI and Workplace Change",
@@ -4289,6 +4570,18 @@ export const articles: Article[] = [
   },
   "intro": "When AI helps a team finish work sooner, the next question is what to do with the time gained. I think that deserves a conversation before workload targets rise. A faster task could make room for work that has been neglected, and the people doing it should have a chance to make that case.",
   "sections": [
+    {
+      "paragraphs": [
+        [
+          "Before deciding how to use the time, ",
+          {
+            "text": "trace one workflow from request to completion",
+            "href": "/blog/where-work-goes-when-ai-speeds-up-a-task/"
+          },
+          "."
+        ]
+      ]
+    },
     {
       "heading": "First, establish what time has actually been saved",
       "paragraphs": [
@@ -4376,9 +4669,15 @@ export const articles: Article[] = [
             "href": "/framework/"
           },
           ". Faster drafting may expose part of an ",
-          { "text": "Output Creator", "href": "/profiles/output-creators/" },
+          {
+            "text": "Output Creator",
+            "href": "/profiles/output-creators/"
+          },
           "’s work. Taking greater responsibility for customer fit creates an opportunity to develop ",
-          { "text": "Relationship Worker", "href": "/profiles/relationship-workers/" },
+          {
+            "text": "Relationship Worker",
+            "href": "/profiles/relationship-workers/"
+          },
           " skills. A short-term goal could be to demonstrate that contribution through the trial, then use the results to discuss how your role could develop."
         ],
         "You may have limited influence over the final allocation of time. A practical proposal gives your manager an option to assess while expectations are still being discussed."
@@ -4405,12 +4704,16 @@ export const articles: Article[] = [
   "related": [
     "how-ai-is-changing-everyday-work",
     "which-human-skills-become-more-valuable"
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Linked to the guide for measuring work from request to completion."
 },
 
 {
   "slug": "can-you-use-ai-tool-at-work",
-  profiles: ["administrative-operators"],
+  "profiles": [
+    "administrative-operators"
+  ],
   "title": "Can You Use That AI Tool at Work? Start With the Task",
   "description": "Using AI at work? Check the task and company guidance, judge when an unapproved tool is suitable, and validate automation before it reaches critical data.",
   "category": "AI Policy, Risk and Workplace Culture",
@@ -4418,13 +4721,18 @@ export const articles: Article[] = [
   "date": "2026-10-02",
   "readTime": "5 min read",
   "heroImage": {
-    "src": "/employers-ai-conversation.webp",
-    "alt": "Colleagues discussing a work decision beside a blank whiteboard",
-    "width": 1594,
-    "height": 986
+    "src": "/blog/ai-tool-permission-hero.webp",
+    "alt": "A person checks a paper list beside meeting notes and a laptop",
+    "width": 1440,
+    "height": 901
   },
-  "intro": "A colleague shows you an AI tool that turns meeting notes into actions. Before using it, consider the task and the information involved. An approved tool may already have clear company guidelines. With an unapproved tool, summarising a public report presents a different judgement from uploading client notes or connecting company systems.",
+  "intro": "Start with your employer’s rules for the tool, the task and the information involved. If the proposed use is unclear, ask the person responsible before sharing work data or connecting a company system. Agree who will check the result before it affects records, customers or decisions.",
   "sections": [
+    {
+      "paragraphs": [
+        "A colleague shows you an AI tool that turns meeting notes into actions. Before using it, consider the task and the information involved. An approved tool may already have clear company guidelines. With an unapproved tool, summarising a public report presents a different judgement from uploading client notes or connecting company systems."
+      ]
+    },
     {
       "heading": "The gap between encouragement and permission",
       "paragraphs": [
@@ -4479,7 +4787,14 @@ export const articles: Article[] = [
       "heading": "Define the task before you configure the tool",
       "paragraphs": [
         "Make the required input, the work to be done and the expected output clear. For a chatbot, put those requirements into the prompt. For an automation, specify them in the workflow design.",
-        ["As a hypothetical example, a project coordinator could use an approved chatbot to extract actions from meeting notes. Her prompt might say: “From these permitted notes, produce an action list with owners and due dates. Mark missing details as unknown. Do not infer commitments that the notes do not contain.” This action-tracking task falls within the ", {"text": "Administrative Operators", "href": "/profiles/administrative-operators/"}, " Work Profile."],
+        [
+          "As a hypothetical example, a project coordinator could use an approved chatbot to extract actions from meeting notes. Her prompt might say: “From these permitted notes, produce an action list with owners and due dates. Mark missing details as unknown. Do not infer commitments that the notes do not contain.” This action-tracking task falls within the ",
+          {
+            "text": "Administrative Operators",
+            "href": "/profiles/administrative-operators/"
+          },
+          " Work Profile."
+        ],
         "She would check the draft against the notes before sharing it. Client launch plans could require different data permissions, even within the same approved tool. Removing names would still leave commercially sensitive details.",
         "Decide where the workflow ends. Producing a draft list leaves the coordinator in control of what enters the project system. Automatically updating records or emailing colleagues needs a separate assessment of those actions."
       ]
@@ -4555,12 +4870,16 @@ export const articles: Article[] = [
   "related": [
     "how-employers-should-talk-about-ai",
     "ai-training-time-practise-work"
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Put the permission decision first and added guidance on applying policy and handling failures."
 },
 
 {
   "slug": "ai-training-time-practise-work",
-  profiles: ["team-coordinators"],
+  "profiles": [
+    "team-coordinators"
+  ],
   "title": "AI Training Needs Time to Practise at Work",
   "description": "A global workforce survey finds uneven access to learning resources. Here is a practical way to build AI practice into work and make human judgement visible.",
   "category": "Human Value, Skills and Leadership",
@@ -4568,13 +4887,25 @@ export const articles: Article[] = [
   "date": "2026-10-01",
   "readTime": "4 min read",
   "heroImage": {
-    "src": "/human-skills-value.webp",
-    "alt": "Three colleagues weighing a decision together around a table",
-    "width": 1594,
-    "height": 986
+    "src": "/blog/ai-training-practice-hero.webp",
+    "alt": "Two colleagues check a practice draft against source material at a desk",
+    "width": 1440,
+    "height": 901
   },
   "intro": "AI use at work is growing, but reported access to learning resources is falling. PwC’s latest survey describes both shifts. A practical team question is where people can practise on real tasks, with time and feedback to improve how AI fits their work.",
   "sections": [
+    {
+      "paragraphs": [
+        [
+          "This guide is about building practice into the working week. If you are deciding what staff need to learn first, see ",
+          {
+            "text": "what AI training should cover",
+            "href": "/blog/ai-training-more-than-tools/"
+          },
+          "."
+        ]
+      ]
+    },
     {
       "heading": "A learning gap sits behind AI adoption",
       "paragraphs": [
@@ -4641,6 +4972,23 @@ export const articles: Article[] = [
           " can help you connect the work you do with the value you add. Use what you’ve learnt to choose a practical next goal."
         ]
       ]
+    },
+    {
+      "paragraphs": [
+        [
+          "For your own learning, start by ",
+          {
+            "text": "choosing a skill for a result you want to produce",
+            "href": "/blog/which-ai-skill-learn-next-role/"
+          },
+          ". The ",
+          {
+            "text": "ADAPTOR framework",
+            "href": "/framework/"
+          },
+          " can help you connect that result to your wider work and goals."
+        ]
+      ]
     }
   ],
   "sources": [
@@ -4658,7 +5006,9 @@ export const articles: Article[] = [
   "related": [
     "how-employers-should-talk-about-ai",
     "which-human-skills-become-more-valuable"
-  ]
+  ],
+  "updatedDate": "2026-12-04",
+  "updateNote": "Clarified the focus on practice time and linked to guidance on what to teach."
 },
 
 {
@@ -4852,6 +5202,33 @@ export const articles: Article[] = [
       ]
     },
     {
+      "table": {
+        "caption": "What to look for in your own tasks",
+        "columns": [
+          "What is changing",
+          "Example",
+          "What to check next"
+        ],
+        "rows": [
+          [
+            "People can do it themselves",
+            "Colleagues can get a standard report without asking you.",
+            "Look for changes in the number and type of requests."
+          ],
+          [
+            "AI gives you a first pass",
+            "A tool drafts the weekly update from notes.",
+            "Check whether the time saved survives corrections and follow-up."
+          ],
+          [
+            "Someone still owns the decision",
+            "A customer case falls outside the usual rules.",
+            "Find out who handles the exception and what judgement they need."
+          ]
+        ]
+      }
+    },
+    {
       "heading": "What has actually changed?",
       "paragraphs": [
         "Make two short lists. Under “I have seen”, put specific changes: fewer requests, a new tool in regular use, different expectations, or work moving to someone else. Under “I am assuming”, put the conclusions you have drawn from those changes.",
@@ -4925,7 +5302,8 @@ export const articles: Article[] = [
     "how-ai-is-changing-everyday-work",
     "which-human-skills-become-more-valuable"
   ],
-  "updatedDate": "2026-11-09"
+  "updatedDate": "2026-12-04",
+  "updateNote": "Added examples of what to check as tasks change and links for deciding what to do next."
 },
   {
     slug: 'microsoft-2026-job-cuts-ai-question',
@@ -4935,10 +5313,17 @@ export const articles: Article[] = [
     category: 'AI Job News and Current Affairs',
     type: 'News reflection',
     date: '2026-09-27',
+    updatedDate: '2026-12-04',
+    updateNote: 'Added a link to help readers apply the lesson to their own career path.',
     readTime: '4 min read',
     heroImage: { src: '/microsoft-workforce-news.webp', alt: 'Two professionals discussing a blank page at work', width: 1594, height: 987 },
     intro: 'In the first week of July 2026, Microsoft announced plans to put 6,000 experts alongside customers building AI systems. Four days later, it said it was eliminating around 4,800 roles. I read those announcements as a sign of demand moving: some roles lose their place while new work still needs people.',
     sections: [
+      {
+        heading: 'What to look for in your own work',
+        callout: true,
+        paragraphs: [['Where your employer is investing and where your role is heading can change at different speeds. ', { text: 'Check whether your career path still fits the work you want to grow into', href: '/blog/ai-job-change-career-progression/' }, '.']],
+      },
       {
         heading: 'The two announcements',
         paragraphs: [

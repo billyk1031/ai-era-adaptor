@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { AdaptorWordmark, ArrowLink, BookCta, Eyebrow } from '../components/SiteShell';
 import { BreadcrumbJsonLd, pageMetadata } from '../lib/seo';
 
@@ -37,6 +38,7 @@ export default function FrameworkPage() {
         <div className="method-prompt"><strong>Ask yourself</strong><p>What work do people depend on me to do? What do I spend time doing? Where do I want to build more responsibility?</p></div>
         <p><strong>Output:</strong> a current work-profile mix that tells you which activities and responsibilities to examine in your Personal SWOT. It describes the work you do and the direction you may want to explore.</p>
         <ArrowLink href="/profiles/">Read all seven Work Profiles</ArrowLink>
+        <p><strong>See it in practice.</strong> <Link className="inline-link" href="/blog/how-ai-is-changing-everyday-work/">Map the work behind a weekly update</Link>.</p>
       </div>
     </div></section>
 
@@ -53,6 +55,7 @@ export default function FrameworkPage() {
         <ol className="instruction-list"><li>Consider your profile mix, career stage, industry, organisation and any Desired Profile.</li><li>Write a few observations in each box. Keep each statement specific enough to discuss; three to five useful signals per box is a workable starting point.</li><li>For each signal, note what you have actually seen: a changed workflow, customer request, manager decision, quality issue, hiring pattern or repeated task.</li><li>Separate the evidence from your interpretation. Mark what you still need to find out so a worry does not harden into a fact.</li><li>Choose the signals that could matter most to your work, options or timing. Start with the ones that need attention now.</li></ol>
         <div className="method-prompt"><strong>Ask yourself</strong><p>What have I observed? What am I inferring from it? What would help me check whether that interpretation is right?</p></div>
         <p><strong>Output:</strong> a personal, evidence-backed SWOT that gives you several real starting points for goals.</p>
+        <p><strong>See it in practice.</strong> <Link className="inline-link" href="/blog/will-ai-replace-my-job/">Use workplace evidence to assess which parts of your job are under pressure</Link>.</p>
       </div>
     </div></section>
 
@@ -69,6 +72,7 @@ export default function FrameworkPage() {
         </div>
         <div className="method-prompt"><strong>Ask yourself</strong><p>Which Threat or Opportunity deserves attention first? What Strength could help, or what Weakness would make the response more realistic to address?</p></div>
         <p><strong>Output:</strong> one or more goals tied to specific SWOT signals. Keep them as outcomes; you will decide the actions in the next step.</p>
+        <p><strong>See it in practice.</strong> <Link className="inline-link" href="/blog/which-ai-skill-learn-next-role/">Choose a useful result to work towards as you learn an AI skill</Link>.</p>
       </div>
     </div></section>
 
@@ -80,6 +84,7 @@ export default function FrameworkPage() {
         <p>Revisit your profile mix and SWOT when your responsibilities, organisation, market, or evidence changes. A quarterly check-in is one practical rhythm; review sooner when something important shifts.</p>
         <div className="method-prompt"><strong>Ask yourself</strong><p>What will I do first? What would count as useful progress? When will I look at the result and decide whether to continue, adjust, or stop?</p></div>
         <p><strong>Output:</strong> an action or milestone linked to a goal, plus a date to learn from the result.</p>
+        <p><strong>See it in practice.</strong> <Link className="inline-link" href="/blog/ai-agent-workplace-context/">Test whether better context improves an AI agent’s work</Link>.</p>
       </div>
     </div></section>
 

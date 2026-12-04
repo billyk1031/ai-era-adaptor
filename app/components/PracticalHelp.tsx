@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { taskAuditPath } from '../lib/blog-guides';
 
 const startingPoints = [
   { href: '/blog/will-ai-replace-my-job/', title: 'Is AI putting my job at risk?', description: 'Separate changes you can observe from assumptions, then decide what to check or do next.', action: 'Assess your situation' },
@@ -16,6 +17,10 @@ export function PracticalHelp() {
           <h3>{item.title}</h3><p>{item.description}</p>
           <span className="practical-help-action">{item.action} <span aria-hidden="true">→</span></span>
         </Link>)}
+      </div>
+      <div className="practical-help-worksheet">
+        <Link className="inline-link" href="/start/">Make a first ADAPTOR plan</Link>
+        <Link className="inline-link" href={taskAuditPath}>Print the free 20-minute task-audit worksheet</Link>
       </div>
     </div>
   </section>;
