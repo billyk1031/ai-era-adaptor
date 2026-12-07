@@ -5275,7 +5275,7 @@ export const articles: Article[] = [
   {
   "slug": "will-ai-replace-my-job",
   "profiles": [],
-  "title": "Will AI Take My Job? Assess Your Work and Choose a Next Step",
+  "title": "Will AI Replace My Job? Assess Your Work and Choose a Next Step",
   "description": "Assess how AI could affect demand for your work. Check tasks, self-service and workplace evidence, then choose a next step you can review.",
   "category": "Jobs and Careers in the AI Era",
   "type": "Coaching",
