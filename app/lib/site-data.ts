@@ -53,6 +53,114 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "when-ai-adds-stress-at-work",
+  "title": "What to Do When AI Adds Stress to Your Working Day",
+  "description": "If AI adds pressure through tighter schedules, more reviews or extra checks, use ADAPTOR to show what changed and agree a manageable next step.",
+  "category": "AI and Workplace Change",
+  "type": "Knowledge / Advice",
+  "date": "2026-12-07",
+  "readTime": "4 min read",
+  "intro": "AI can make one part of your job quicker and still leave you more stretched by the end of the day. A queue fills faster than you can clear it. You’re asked to review more drafts between meetings. A recommendation looks ready to use, but you still have to check it against the original records. When that work starts spilling into breaks or evenings, take one recent example to your manager and agree what needs to change.",
+  "profiles": [],
+  "sections": [
+    {
+      "paragraphs": [
+        [
+          "In an eight-month study at one US technology company, Berkeley Haas researchers Aruna Ranganathan and Xingqi Maggie Ye observed employees taking on a wider range of tasks and working through breaks or into the evening. Eurofound’s December paper highlights another way pressure can build. In its analysis of EU employee survey responses from 2024, people who reported that software allocated their tasks, set their hours or monitored their performance were more likely to report high demands and job strain. That survey covered workplace software broadly. ",
+          {
+            "text": "Berkeley Haas researcher interview",
+            "href": "https://newsroom.haas.berkeley.edu/ai-promised-to-free-up-workers-time-uc-berkeley-haas-researchers-found-the-opposite/"
+          },
+          " · ",
+          {
+            "text": "Eurofound’s December paper",
+            "href": "https://www.eurofound.europa.eu/en/publications/all/how-climate-change-digital-transformation-and-demographic-change-are-transforming-work-background-paper"
+          },
+          " · ",
+          {
+            "text": "Underlying Eurofound survey analysis",
+            "href": "https://assets.eurofound.europa.eu/f/279033/x/40f203da0f/ef26019en.pdf"
+          }
+        ],
+        [
+          "Our earlier article on ",
+          {
+            "text": "what a team can actually finish when AI produces more",
+            "href": "/blog/when-ai-produces-more-can-your-team-finish-more/"
+          },
+          " looked at the work from request to delivery. From your side, the question is what you need to do the work well and still have time to recover."
+        ]
+      ]
+    },
+    {
+      "heading": "Find where the pressure comes from",
+      "paragraphs": [
+        [
+          "Use the ",
+          {
+            "text": "Profile step",
+            "href": "/framework/#profile"
+          },
+          " to identify a result people rely on you to deliver. Think of a recent day when you struggled to deliver it alongside everything else. Pick the change that made the biggest difference."
+        ]
+      ],
+      "bullets": [
+        "A tighter schedule or a fuller queue. If the new plan repeatedly leaves several hard jobs due at once, show where those deadlines collide. Ask your manager to decide what comes first and what can move.",
+        "More to review. If colleagues can generate several versions of a document and each lands with you for comments, ask them to agree which version needs a decision. If you can control when you handle routine reviews, group them into a block of time so every new draft doesn’t interrupt work already in progress.",
+        "Extra validation. If an AI summary or recommendation needs to be checked against original records, show what the check involves and why it matters. Ask for the source records at handover, time to check them and someone to resolve any conflict you can’t settle."
+      ]
+    },
+    {
+      "paragraphs": [
+        "Start with what you already know from doing the work. One example may give your manager enough to act. If you need to show a pattern, use a few comparable cases from your normal work records."
+      ]
+    },
+    {
+      "heading": "Use your SWOT to turn a concern into a request",
+      "paragraphs": [
+        [
+          "In a ",
+          {
+            "text": "personal AI-Era SWOT",
+            "href": "/framework/#personal-swot"
+          },
+          ", a threat could be a turnaround target that assumes AI has removed work you still have to do. A strength could be knowing which discrepancies change a decision and how to resolve them. Put the two together. Your first goal might be to complete the necessary checks within normal hours while keeping urgent work on time."
+        ],
+        "Tell your manager what changed, what it now takes to get the work right and what you want to try. For example, imagine your team uses AI to draft case summaries."
+      ]
+    },
+    {
+      "callout": true,
+      "paragraphs": [
+        "“The summaries arrive faster now, but I’m still tracing the figures back to the case records before I sign off. Twice this week that meant finishing after hours. Could we send the records with each summary and agree which cases I should prioritise when several arrive together? Let’s check next Friday whether I’m getting the urgent cases through within my normal hours.”"
+      ]
+    },
+    {
+      "paragraphs": [
+        "If your manager can’t change the tool, ask who can and agree what can change in the meantime. If colleagues are feeling the same pressure, bring a couple of examples together. Raise concerns affecting your health or safety promptly through the appropriate workplace channel."
+      ]
+    },
+    {
+      "heading": "Check whether the change gives you some breathing room",
+      "paragraphs": [
+        "At the review, look at whether you had time to do the work properly, take your breaks and finish within your usual hours. Ask your manager to check whether the change gave colleagues more work or left important cases waiting. If it did, agree how to adjust the plan.",
+        "Once the workload is manageable, you may spot an opportunity worth pursuing. If your checks keep uncovering the same avoidable problem, ask for time to help improve how colleagues prepare the work for review. If your changes help colleagues spot the problem earlier, you have an example of how your judgement improved the work."
+      ]
+    }
+  ],
+  "related": [
+    "when-ai-produces-more-can-your-team-finish-more",
+    "when-ai-makes-work-more-complex"
+  ],
+  "heroImage": {
+    "src": "/employers-ai-conversation.webp",
+    "alt": "Four colleagues talking beside an office whiteboard",
+    "width": 1594,
+    "height": 986
+  }
+},
+
+{
   "slug": "output-creators-add-value-with-ai",
   "title": "How Can Output Creators Add Value When AI Produces Good Work Quickly?",
   "description": "When AI can produce polished creative work quickly, see how writers, designers and art directors can show what their judgement changes for the audience.",
