@@ -614,7 +614,7 @@ export const articles: Article[] = [
 },
 {
   "slug": "should-you-apply-job-advert-ai-skills",
-  "title": "Should You Apply When a Job Advert Asks for ‘AI Skills’?",
+  "title": "AI Skills on Your CV: What to Write When a Job Advert Asks for AI Skills",
   "description": "Read what a job advert asks you to do with AI, then tailor your CV and cover letter and prepare for the interview.",
   "category": "Jobs and Careers in the AI Era",
   "type": "Knowledge / Advice",
