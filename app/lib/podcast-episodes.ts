@@ -10,6 +10,10 @@ const episodes: Record<string, PodcastEpisode | undefined> = {
     audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/130707104/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F16d3684c-d881-6b3f-ee7f-8379a93d118d.mp3',
     episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/How-Can-Output-Creators-Add-Value-When-AI-Produces-Good-Work-Quickly-e3tjc70',
   },
+  'when-ai-adds-stress-at-work': {
+    audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/130895795/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F955154e6-63c8-4d9a-3307-4be7b57f739e.mp3',
+    episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/What-to-Do-When-AI-Adds-Stress-to-Your-Working-Day-e3tp4fj',
+  },
 };
 
 export function getPodcastEpisode(slug: string) {

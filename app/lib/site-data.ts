@@ -53,6 +53,83 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "ai-team-collaboration-specialist-expertise",
+  "title": "When AI Helps Teams Do More Themselves, What Do They Need From Each Other?",
+  "description": "An AI assistant helped staff handle routine questions and specialists became more widely consulted. See how teams can collaborate and specialists can adapt.",
+  "category": "AI and Workplace Change",
+  "type": "Knowledge / Advice",
+  "date": "2026-12-08",
+  "readTime": "4 min read",
+  "intro": "An AI assistant that can answer routine questions might seem likely to cut down on conversations between colleagues. At one technology services firm, the opposite happened. People with access to an AI assistant reported working with more colleagues and turning to more of them for advice. Technical specialists became more sought after, even as sales staff described answering straightforward questions themselves.",
+  "profiles": [],
+  "sections": [
+    {
+      "paragraphs": [
+        "That gives teams a reason to think about where they want people to work together after introducing AI. If routine preparation gets easier, colleagues have a chance to work together earlier on decisions that are expensive to reverse."
+      ]
+    },
+    {
+      "heading": "What changed when teams had access to AI",
+      "paragraphs": [
+        [
+          "Researchers randomly assigned 42 teams at a Central European technology services firm either to receive an AI assistant connected to company knowledge or to continue as usual. The analysis followed 316 employees who answered surveys before the change and three months later. The firm’s generalists were customer-facing sales staff. Its specialists were technical product and service experts who supported them. ",
+          {
+            "text": "Büchsenschuss and colleagues, INSEAD working paper",
+            "href": "https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75355"
+          }
+        ],
+        "Employees with AI access reported more working relationships and more connections for expert advice. Generalists and specialists saw similar increases in overall collaboration. Generalists reported larger gains in the number of projects they worked on, while specialists saw a larger rise in the number of colleagues who named them as sources of expert advice.",
+        "The researchers also interviewed seven generalists and six specialists. Generalists described resolving simpler requests on their own and involving colleagues in more complex projects. Specialists said AI helped them assemble information and prepare better answers. Some described colleagues returning for their advice. At this firm, easier access to information went together with wider use of specialist expertise."
+      ]
+    },
+    {
+      "heading": "Decide where working together will improve the result",
+      "paragraphs": [
+        "When introducing AI, start with a decision your team makes regularly and ask when specialist input can still change it. In customer-facing work, that might be the point before someone commits to a delivery date or a technical option. If generalists can use AI to assemble the relevant facts sooner, bring in specialists while there are still options to weigh. Waiting until a proposal is ready for sign-off leaves less room to act on what they find.",
+        "Give both groups a say in setting that boundary. Generalists know which customer questions keep coming up. Specialists know which conditions can make a standard answer unsuitable. Together they can agree which answers people can use from current guidance, which cases call for a discussion, and who will record a decision that the next person can reuse. When an exception keeps recurring, use what the team learns to improve the guidance or reconsider where the decision sits.",
+        "Manage expectations as the work changes. Fewer routine questions can free up time while new projects draw more heavily on specialist judgement. Look at where advice changed a decision or prevented rework, and how much time it took. That gives you a better basis for setting workload expectations than counting how many questions AI answered."
+      ]
+    },
+    {
+      "heading": "Use ADAPTOR to decide where to deepen your expertise",
+      "paragraphs": [
+        "If you’re a specialist, look at what colleagues still ask you to do once they have found the standard answer. They may need you to interpret conflicting evidence, weigh a trade-off or tell them what they can safely commit to. Those requests give you something concrete to work with when deciding where to develop.",
+        [
+          "Start with the work in your ",
+          {
+            "text": "ADAPTOR Profile",
+            "href": "/framework/#profile"
+          },
+          ". Take a few recent requests and ask what changed because you got involved. Then use a ",
+          {
+            "text": "personal SWOT",
+            "href": "/framework/#personal-swot"
+          },
+          " to connect what you’ve observed to a development choice. A Strength might be recognising a technical dependency that changes what the team can promise. A Threat might be that colleagues increasingly use AI to retrieve the standard advice that once accounted for much of your work. An Opportunity might be to get involved earlier in evaluating options, while the team can still change course."
+        ],
+        [
+          "Turn one of those observations into a ",
+          {
+            "text": "short-term goal",
+            "href": "/framework/#goals"
+          },
+          ". If colleagues repeatedly come to you too late to change a commitment, aim to help them assess the important trade-offs earlier. Over the next month, join the early review of a few live decisions. Keep track of which options your input changed, which commitments it helped the team make with confidence, and where you needed knowledge you didn’t yet have. Use that evidence to decide which part of your expertise to develop next."
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "when-ai-produces-more-can-your-team-finish-more",
+    "which-human-skills-become-more-valuable"
+  ],
+  "heroImage": {
+    "src": "/human-skills-value.webp",
+    "alt": "Three colleagues discussing a document around a table",
+    "width": 1594,
+    "height": 986
+  }
+},
+{
   "slug": "when-ai-adds-stress-at-work",
   "title": "What to Do When AI Adds Stress to Your Working Day",
   "description": "If AI adds pressure through tighter schedules, more reviews or extra checks, use ADAPTOR to show what changed and agree a manageable next step.",
