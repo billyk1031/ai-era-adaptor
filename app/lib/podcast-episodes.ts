@@ -14,6 +14,10 @@ const episodes: Record<string, PodcastEpisode | undefined> = {
     audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/130895795/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F955154e6-63c8-4d9a-3307-4be7b57f739e.mp3',
     episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/What-to-Do-When-AI-Adds-Stress-to-Your-Working-Day-e3tp4fj',
   },
+  'ai-team-collaboration-specialist-expertise': {
+    audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/130972430/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F8e9f2db8-1bae-80a2-9760-cca4868f695d.mp3',
+    episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/When-AI-Helps-Teams-Do-More-Themselves--What-Do-They-Need-From-Each-Other-e3trfae',
+  },
 };
 
 export function getPodcastEpisode(slug: string) {
