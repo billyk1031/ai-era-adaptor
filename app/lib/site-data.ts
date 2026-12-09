@@ -53,6 +53,76 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "improve-ai-workflow-first-creative-job",
+  "title": "How to Improve Your Team’s AI Workflow in Your First Creative Job",
+  "description": "Starting your first creative job? Learn how your team uses AI, fix a recurring problem and share a change that improves quality and cuts rework.",
+  "category": "Jobs and Careers in the AI Era",
+  "type": "Knowledge / Advice",
+  "date": "2026-12-09",
+  "readTime": "3 min read",
+  "intro": "If you’re starting your first job as a writer, designer or video producer, you can make a useful contribution while you learn the team’s AI tools. Look for one mistake that keeps sending AI-assisted work back for revision. Find out why it happens, test a change and show your colleagues what worked. If they can use it on the next brief, you’ve improved how the team works.",
+  "profiles": [
+    "output-creators"
+  ],
+  "sections": [
+    {
+      "paragraphs": [
+        [
+          "In the ADAPTOR framework, ",
+          {
+            "text": "Output Creators",
+            "href": "/profiles/output-creators/"
+          },
+          " make things for an audience, from campaign materials to staff training. Some industry practitioners surveyed by D&AD reported that routine junior tasks were changing or disappearing as AI entered their work. Working through a recurring problem with a reviewer gives you a chance to learn what your team considers good work and why. ",
+          {
+            "text": "Creative Bloq’s reporting on the D&AD survey",
+            "href": "https://www.creativebloq.com/news/creative-jobs-are-changing-faster-than-students-can-prepare-for-them-a-new-report-finds"
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "Learn where the tools earn their place",
+      "paragraphs": [
+        "Start with a type of work your team produces regularly. Take a recent brief and try the tool your colleagues use for it. Compare what you get with the piece they signed off. If a writing tool is good at shortening copy, for instance, check what gets lost when it compresses several conditions into one sentence. A cleaner line can quietly change who qualifies for an offer or what someone needs to do next.",
+        "Before using the tool again, agree with your reviewer which parts need checking and what to check them against. A training writer can check whether a colleague can follow the steps in order. A designer adapting a campaign for a smaller screen can check whether the main message and its qualification are both still visible. Learn where the tool reliably saves you effort and where you still need source material, audience feedback or a colleague’s judgement."
+      ]
+    },
+    {
+      "heading": "Fix the next draft as well as this one",
+      "paragraphs": [
+        "When AI produces an unsatisfactory result, correct the piece and trace the problem back to the point where it entered the work. A missing fact may call for better source material. If the AI repeatedly merges two distinct cases, split them in the brief or handle that part yourself. Try the change on a comparable assignment and check whether it prevents the same error during review.",
+        "Imagine you’re turning a returns procedure into a short training video. AI gives you a workable storyboard, but the on-screen instructions tell staff to offer an immediate replacement when some orders need a warehouse check first. You take the storyboard to the returns lead, who shows you where the routes diverge and which order details tell staff which route to follow. You put those two routes into the brief and ask AI to draft each separately. Before sign-off, a colleague uses the revised video to talk through one order of each kind. Their answers tell you whether the distinction survived the edit."
+      ]
+    },
+    {
+      "heading": "Give the team something it can use",
+      "paragraphs": [
+        "Show a colleague what went wrong, what you changed and where the change helped. If they make similar videos, give them the revised brief and the two cases you used to check it. Put both in the shared template once the team agrees they’re useful. If you lead the team, make time for this in the next review so people can compare results while the work is still fresh.",
+        [
+          "A good ",
+          {
+            "text": "short-term goal",
+            "href": "/framework/#goals"
+          },
+          " for your first month is to improve one recurring assignment. On the next comparable brief, watch for the same error and compare how much time you and your reviewer spend getting the work to sign-off. Use the same quality check. If the audience gets what it needs and the team spends less time correcting the work, keep the change."
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "output-creators-add-value-with-ai",
+    "which-ai-skill-learn-next-role",
+    "skills-to-keep-practising-with-ai"
+  ],
+  "heroImage": {
+    "src": "/blog/first-creative-job-video-studio.webp",
+    "alt": "Two video makers review footage of a parcel in a studio with pinned storyboards and a camera on a tripod.",
+    "width": 1594,
+    "height": 987
+  }
+},
+{
   "slug": "ai-team-collaboration-specialist-expertise",
   "title": "When AI Helps Teams Do More Themselves, What Do They Need From Each Other?",
   "description": "An AI assistant helped staff handle routine questions and specialists became more widely consulted. See how teams can collaborate and specialists can adapt.",
