@@ -53,6 +53,115 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "ai-can-change-hands-on-work",
+  "title": "AI Can Change All Kinds of Work. How Can You Prepare?",
+  "description": "From forestry to warehouse unloading, AI can reach hands-on work through equipment. Use ADAPTOR to decide how to prepare before it reaches your workplace.",
+  "category": "AI and Workplace Change",
+  "type": "News reflection",
+  "date": "2026-12-10",
+  "readTime": "3 min read",
+  "intro": "AI can change work that seems far removed from it. If you spend your shift unloading lorries, tending crops or operating machinery, AI may first reach you through a piece of equipment. It could change what you do on a normal shift and when colleagues need your judgement. It’s worth finding out what’s being tested in your line of work while you still have time to prepare.",
+  "profiles": [],
+  "sections": [
+    {
+      "paragraphs": [
+        [
+          "Earlier this year, a drone built by the Swedish company AirForestry cut down trees in a working forest. In a separate test, a drone went through a harvesting sequence on its own. Reporting on 7 December, Rahim Amir explained how far the equipment has come. The companies testing it want drones to use AI to choose which trees to remove while operators oversee the work. ",
+          {
+            "text": "TechRadar Pro’s reporting",
+            "href": "https://www.techradar.com/pro/this-20-foot-drone-fells-trees-and-flies-them-out-of-the-woods-but-the-ai-that-makes-the-business-work-hasnt-left-the-test-field-yet"
+          }
+        ]
+      ]
+    },
+    {
+      "heading": "AI can reach a job one task at a time",
+      "paragraphs": [
+        [
+          "Thinning a forest involves choosing which trees to remove so the ones left standing have room to grow. Cutting and carrying a selected tree is one part of the work. Choosing the tree is another. The Swedish pilot is exploring both, with a shift towards operators supervising the equipment. Skogforsk, the Swedish forestry research institute, found in a simulation that one drone was unlikely to compete economically with conventional machinery under the conditions it modelled. One operator overseeing several could change that calculation. ",
+          {
+            "text": "Swedish pilot announcement",
+            "href": "https://www.sca.com/en/media/news/2026/thinning-from-above-with-drones/"
+          },
+          " · ",
+          {
+            "text": "Skogforsk’s study",
+            "href": "https://www.skogforsk.se/english/research--results/research-notes/2024/the-potential-of-aerial-drones-for-thinning-operations/"
+          }
+        ],
+        [
+          "The pace varies with the task and the site. MIT News reported that logistics sites in the US were already using robots that combine AI and machine vision to lift boxes out of trailers. In a Spanish almond orchard, researchers tested a robot that identifies and sprays individual weeds. Its weed detection performed much worse in summer conditions, when light under the canopy was uneven. On a loading dock, AI may change who does the lifting. In an orchard, it may change where someone needs to check what the machine has missed. ",
+          {
+            "text": "MIT News on warehouse unloading",
+            "href": "https://news.mit.edu/2025/robots-spare-warehouse-workers-heavy-lifting-1205"
+          },
+          " · ",
+          {
+            "text": "Applied Sciences orchard study",
+            "href": "https://www.mdpi.com/2076-3417/16/16/7982"
+          }
+        ],
+        [
+          "You can also find yourself ",
+          {
+            "text": "taking on new responsibilities when other people use AI",
+            "href": "/blog/ai-changes-your-job-without-using-it/"
+          },
+          ", even if you never touch the tool."
+        ]
+      ]
+    },
+    {
+      "heading": "Prepare before the change reaches your workplace",
+      "paragraphs": [
+        "Imagine you work on the goods-in team at a warehouse. You’ve heard that another site is using a robot to unload trailers. Your own site is still unloading by hand. You can use the four steps of ADAPTOR to decide what’s worth doing now."
+      ],
+      "steps": [
+        [
+          "Profile. Look at what people rely on you to do during a shift. You unload boxes, check deliveries and decide what needs a closer look before it goes into stock. Start with those responsibilities when you look at the ",
+          {
+            "text": "ADAPTOR Work Profiles",
+            "href": "/profiles/"
+          },
+          "."
+        ],
+        "Personal SWOT. You know which deliveries tend to arrive with crushed boxes or shifted loads. That’s a strength. You have little experience of how the robot flags a problem. If your site brings in similar equipment, it could reduce the time you spend lifting. It could also give you a chance to help the team work out which loads still need someone’s attention.",
+        "Goals. Find out how the other site handles deliveries you’d normally inspect. That will help you decide whether learning to supervise the equipment is a useful next step.",
+        "Action. Ask your shift lead if you can speak to someone who’s worked with the robot. Bring one example you know, such as a delivery with crushed boxes at the bottom of a stack. Ask who spots it, who decides how to handle it and what a colleague needs to learn to take on that responsibility. Use the answer to choose one skill to practise or a change to watch for."
+      ]
+    },
+    {
+      "paragraphs": [
+        [
+          "Pick one task in your own job that you assume AI is unlikely to touch. Use the ",
+          {
+            "text": "20-minute task audit",
+            "href": "/blog/how-ai-is-changing-everyday-work/"
+          },
+          " to break it into steps. Find out whether anyone in your line of work is already testing a different way to do it. If they are, ask what people still need to know or decide. That gives you a place to start preparing, even if your workplace carries on as it does today. The ",
+          {
+            "text": "ADAPTOR framework",
+            "href": "/framework/"
+          },
+          " walks through the four steps in more detail."
+        ]
+      ]
+    }
+  ],
+  "related": [
+    "how-ai-is-changing-everyday-work",
+    "ai-changes-your-job-without-using-it",
+    "which-ai-skill-learn-next-role"
+  ],
+  "heroImage": {
+    "src": "/blog/ai-hands-on-work-warehouse.webp",
+    "alt": "Two warehouse workers watch a robotic arm place a box on a conveyor beside an open lorry trailer.",
+    "width": 1586,
+    "height": 992
+  }
+},
+
+{
   "slug": "improve-ai-workflow-first-creative-job",
   "title": "How to Improve Your Team’s AI Workflow in Your First Creative Job",
   "description": "Starting your first creative job? Learn how your team uses AI, fix a recurring problem and share a change that improves quality and cuts rework.",
