@@ -53,6 +53,101 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "how-teams-use-ai-for-the-same-task",
+  "title": "How Does Your Team Use AI for the Same Task?",
+  "description": "Use ten minutes in your next team meeting to compare how colleagues use AI for the same task and decide what to share or practise.",
+  "category": "Human Value, Skills and Leadership",
+  "type": "Knowledge / Advice",
+  "date": "2026-12-11",
+  "readTime": "3 min read",
+  "intro": "Give three people the same AI tool and they may use it quite differently. For a weekly update, one person might paste their notes into a chatbot. Another might give it the team’s template. A third might learn to set up an agent that gathers the latest information and prepares a draft. If all you see is the finished update, it’s easy to miss what each person has worked out or where they still need help.",
+  "profiles": [],
+  "sections": [
+    {
+      "paragraphs": [
+        "If you manage a team, set aside ten minutes in your next meeting to compare how people use AI for one task they already do. You could come away with a method someone else can use, a check everyone needs, or a skill the team wants to learn."
+      ]
+    },
+    {
+      "heading": "What colleagues might miss",
+      "paragraphs": [
+        [
+          "In December 2026, University of Sydney researchers Kai Riemer and Sandra Peter published interim findings from interviews with more than 75 knowledge workers who use generative AI in their daily work. Some described fewer informal questions reaching colleagues. Others said using AI privately helped them prepare to ask a colleague. The researchers also heard from people who used scheduled prompts or agents to prepare recurring reports and briefings. ",
+          {
+            "text": "Research snapshot, section 2.2 on collaboration",
+            "href": "https://plus.sydney.edu.au/sites/default/files/2026-12/leading-ai-transition-2026-snapshot.pdf#page=43"
+          },
+          " · ",
+          {
+            "text": "Section 3.4 on personal automation",
+            "href": "https://plus.sydney.edu.au/sites/default/files/2026-12/leading-ai-transition-2026-snapshot.pdf#page=25"
+          }
+        ],
+        "A quick conversation about a task can reveal how someone does it and where they get stuck. When those conversations happen less often, useful discoveries can stay with the person who made them. The colleague who built an agent might have solved the tedious part of gathering updates. The colleague using a template might have found a better way to distinguish a proposal from a decision. Both could help the team, and some people may need time or help to try either approach."
+      ]
+    },
+    {
+      "heading": "Try this in your next team meeting",
+      "paragraphs": [
+        "Pick a task several people do, such as preparing an update or turning meeting notes into actions. Bring one ordinary example everyone can discuss. Ask people to talk through how they did the work. They can explain their method in their own words and keep their chats private."
+      ],
+      "steps": [
+        "Compare how people did the task. Ask two people what they gave AI, what they asked it to do, and what they checked or changed afterwards. Include someone who uses it occasionally if you can. Ask where either person could use help.",
+        [
+          "Choose one thing worth passing on or practising. A template might be ready to share. A check that catches a recurring mistake might be worth showing everyone. If several people want to learn how to set up an agent, pair one of them with someone who has done it and give them time to try it on an approved task. A ",
+          {
+            "text": "small test on a recurring assignment",
+            "href": "/blog/improve-ai-workflow-first-creative-job/"
+          },
+          " gives them a way to see whether it helps."
+        ],
+        [
+          "See whether someone else can use it. Agree who will try the change on the next comparable task and ",
+          {
+            "text": "set a date to review what happened",
+            "href": "/framework/#action"
+          },
+          ". To see what they’ve ",
+          {
+            "text": "learnt from doing the work",
+            "href": "/blog/ai-answer-learning-work/"
+          },
+          ", ask what they could do on their own and where they still needed help. See whether the new method makes the work easier while preserving the checks people rely on."
+        ]
+      ]
+    },
+    {
+      "paragraphs": [
+        "People will keep finding new ways to use AI as their work changes. Make room to talk about what they’re trying. When the next person takes on the task, they can start with what a colleague has already learnt."
+      ]
+    }
+  ],
+  "related": [
+    "improve-ai-workflow-first-creative-job",
+    "ai-answer-learning-work",
+    "ai-team-collaboration-specialist-expertise"
+  ],
+  "heroImage": {
+    "src": "/blog/how-teams-use-ai-for-the-same-task.webp",
+    "alt": "Three colleagues around a table look at a printed template beside a laptop and an open notebook.",
+    "width": 1440,
+    "height": 811
+  },
+  "sources": [
+    {
+      "title": "Kai Riemer and Sandra Peter, Work in Progress: Leading the AI transition (Snapshot), University of Sydney",
+      "url": "https://plus.sydney.edu.au/sites/default/files/2026-12/leading-ai-transition-2026-snapshot.pdf",
+      "date": "December 2026"
+    },
+    {
+      "title": "University of Sydney, announcement of the interim findings",
+      "url": "https://www.sydney.edu.au/news-opinion/news/2026/12/03/making-ai-work-for-australia-will-take-experimentation.html",
+      "date": "3 December 2026"
+    }
+  ]
+},
+
+{
   "slug": "ai-can-change-hands-on-work",
   "title": "AI Can Change All Kinds of Work. How Can You Prepare?",
   "description": "From forestry to warehouse unloading, AI can reach hands-on work through equipment. Use ADAPTOR to decide how to prepare before it reaches your workplace.",
