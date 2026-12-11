@@ -22,6 +22,10 @@ const episodes: Record<string, PodcastEpisode | undefined> = {
     audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131044779/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F39ba39b0-59a7-dfab-c324-b599b312b1a8.mp3',
     episodeUrl: 'https://creators.spotify.com/pod/profile/billy-kan6/episodes/How-to-Improve-Your-Teams-AI-Workflow-in-Your-First-Creative-Job-e3ttlvb',
   },
+  'ai-can-change-hands-on-work': {
+    audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131120387/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F013bdedf-bc49-1409-3ec2-6522f2fd0932.mp3',
+    episodeUrl: 'https://creators.spotify.com/pod/profile/billy-kan6/episodes/AI-Can-Change-All-Kinds-of-Work--How-Can-You-Prepare-e3tvvq3',
+  },
 };
 
 export function getPodcastEpisode(slug: string) {
