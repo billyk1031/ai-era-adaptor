@@ -53,6 +53,90 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "stand-out-job-interview-ai",
+  "title": "How Can You Stand Out in a Job Interview When Everyone Can Use AI?",
+  "description": "How a hiring manager can assess an AI-assisted proposal and how a candidate can stand out by explaining what would change their recommendation.",
+  "category": "Human Value, Skills and Leadership",
+  "type": "Opinion",
+  "date": "2026-12-14",
+  "readTime": "3 min read",
+  "intro": "You’ve used AI to help you prepare a proposal for a job interview. You’re pleased with it. Then you wonder how many other candidates will turn up with something just as good.",
+  "profiles": [],
+  "sections": [
+    {
+      "paragraphs": [
+        "The hiring manager looking through those proposals has much the same problem. If several people have produced a good piece of work, who can the manager trust to make the decisions that go with the job?",
+        [
+          "In a ",
+          {
+            "text": "2026 Western Governors University survey",
+            "href": "https://www.wgu.edu/content/dam/wgu-65-assets/web-sites/mvp/partner/thought-leadership/regions-2026/WGU_Workforce_Decoded_2026_Washington.pdf#page=3"
+          },
+          ", 66 of the 105 hiring professionals surveyed in Washington state said AI made it harder to assess candidates’ skills. About a third said AI made applications look so similar that they struggled to tell candidates apart."
+        ],
+        "If the job involves using AI, I’d let candidates use it for the assignment. Then I’d spend part of the interview on a decision they had to make along the way. That’s where I think a candidate has the best chance to stand out."
+      ]
+    },
+    {
+      "heading": "Which decision would you want to discuss?",
+      "paragraphs": [
+        [
+          {
+            "text": "Axios Seattle asked what jobseekers could do",
+            "href": "https://www.axios.com/local/seattle/2026/12/14/seattle-tech-jobs-ai-interviews-hiring-resumes"
+          },
+          ". One suggestion was to try AI on a project in your field and identify where you used your own judgement."
+        ],
+        [
+          "When you’re deciding ",
+          {
+            "text": "what to put on your CV",
+            "href": "https://ai-era-adaptor.com/blog/should-you-apply-job-advert-ai-skills/"
+          },
+          ", you might choose the project with the most impressive result. For the interview, I’d go back to the point when you were least sure what to do."
+        ],
+        [
+          "Perhaps AI gave you two perfectly reasonable options. What did you know about the people affected that made you favour one? If you had to go and find something out, explain who you asked and how their answer influenced your choice. That’s often the part of ",
+          {
+            "text": "an AI-assisted project",
+            "href": "https://ai-era-adaptor.com/blog/show-your-value-ai-assisted-developer/"
+          },
+          " that’s hardest to see in the finished work."
+        ],
+        "You can bring that up yourself when you present your proposal. Explain the alternative you seriously considered and what would make you choose it instead. You’ve just given the interviewer a good reason to ask you more about your work."
+      ]
+    },
+    {
+      "heading": "What would you trust this person to decide?",
+      "paragraphs": [
+        [
+          "If you’re hiring, start with a decision the successful candidate will have to make regularly. The ",
+          {
+            "text": "ADAPTOR Work Profiles",
+            "href": "https://ai-era-adaptor.com/profiles/"
+          },
+          " can help you pick one. Someone who prepares a weekly report might be responsible for interpreting the figures, getting colleagues to agree on a priority, or both. Which part will you rely on them for?"
+        ],
+        "AI can help candidates prepare a convincing explanation of their choices too. That’s why I’d change one fact in the brief during the interview. Give everyone the same change and the same rules about using AI. Allow time for questions and listen for how the new information affects the candidate’s reasoning.",
+        "Imagine a candidate has used AI to plan a software launch. You tell them only half the support team will be available. They ask when staff needed the most help during the trial. If most calls came during setup, they suggest staggering setup times so everyone can still launch on Monday.",
+        "I’d give as much credit to someone who could explain why the original plan still works as to someone who spots a good reason to change it. If part of the job has to be done without AI, I’d ask candidates to demonstrate that part independently.",
+        "You may walk into the interview with exactly the same recommendation as the next candidate. You can still stand out by showing the hiring manager what you had to find out before you were willing to put your name to it."
+      ]
+    }
+  ],
+  "related": [
+    "how-to-ask-about-ai-job-interview",
+    "which-human-skills-become-more-valuable"
+  ],
+  "heroImage": {
+    "src": "/human-skills-value.webp",
+    "alt": "A candidate discusses a written proposal with two interviewers",
+    "width": 1594,
+    "height": 986
+  }
+},
+
+{
   "slug": "how-teams-use-ai-for-the-same-task",
   "title": "How Does Your Team Use AI for the Same Task?",
   "description": "Use ten minutes in your next team meeting to compare how colleagues use AI for the same task and decide what to share or practise.",
