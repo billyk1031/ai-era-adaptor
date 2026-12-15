@@ -30,6 +30,10 @@ const episodes: Record<string, PodcastEpisode | undefined> = {
     audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131194711/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fd1a5a919-3187-b400-851b-69661d1d9d28.mp3',
     episodeUrl: 'https://creators.spotify.com/pod/profile/billy-kan6/episodes/How-Does-Your-Team-Use-AI-for-the-Same-Task-e3u28cn',
   },
+  'stand-out-job-interview-ai': {
+    audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131396791/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F056ba5ac-4615-a738-877d-7231c75203f4.mp3',
+    episodeUrl: 'https://creators.spotify.com/pod/profile/billy-kan6/episodes/How-Can-You-Stand-Out-in-a-Job-Interview-When-Everyone-Can-Use-AI-e3u8dnn',
+  },
 };
 
 export function getPodcastEpisode(slug: string) {
