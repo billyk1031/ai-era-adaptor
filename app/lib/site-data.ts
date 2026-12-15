@@ -53,6 +53,125 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "ai-job-change-employer-training",
+  "title": "When AI Changes Your Job, What Should Your Employer Teach You?",
+  "description": "When AI changes your responsibilities, agree what you can already handle, what your employer will teach you and when you’re ready to decide independently.",
+  "category": "Human Value, Skills and Leadership",
+  "type": "Knowledge / Advice",
+  "date": "2026-12-15",
+  "readTime": "4 min read",
+  "heroImage": {
+    "src": "/blog/ai-training-practice-hero.webp",
+    "alt": "Two colleagues compare a draft with source material at a desk.",
+    "width": 1440,
+    "height": 901
+  },
+  "intro": "When AI changes a job you’ve done for years, how do you work out what training you need? I’d start by asking your manager, ‘What will you expect me to do on my own for the first time?’",
+  "profiles": [
+    "analysts"
+  ],
+  "sections": [
+    {
+      "heading": "What’s new about the job?",
+      "paragraphs": [
+        "When your team first starts using AI, your experience can help you spot a poor recommendation. You may still need someone to show you which records the tool can draw on and how to check what it left out.",
+        "There’s a second change that’s easy to miss. Once AI takes over part of a task, your manager may ask you to make a decision that a more senior colleague used to make. You could know the old task inside out and have very little experience of making that decision.",
+        [
+          {
+            "text": "Acas advises employers",
+            "href": "https://www.acas.org.uk/one-third-of-employers-think-ai-will-increase-productivity"
+          },
+          " to involve staff when introducing AI and points out that people may need training to get useful results. If you manage the team, bring the person who currently makes the decision into that conversation. They can explain what they look for before they act on a recommendation and when they’d seek a second opinion."
+        ]
+      ]
+    },
+    {
+      "heading": "What can you already do?",
+      "paragraphs": [
+        [
+          "If your own ",
+          {
+            "text": "responsibilities are changing",
+            "href": "/blog/ai-changes-tasks-redefine-roles/"
+          },
+          ", take a recent piece of work to your manager. Talk through where you used to hand it over. Ask what the other person did next and which parts you’ll now be taking on."
+        ],
+        [
+          "You may already have enough experience to handle some of that work. For the part you’re least familiar with, agree on a ",
+          {
+            "text": "short-term goal",
+            "href": "/framework/#goals"
+          },
+          ". Describe the decision you want to be able to make independently and the circumstances in which you’ll still need help."
+        ],
+        "Imagine you used to forecast how many calls a service centre would receive each week. AI now produces the forecast and recommends moving two people from email support to the phones on Monday mornings. Your manager asks you to advise on the move.",
+        [
+          "You know why calls peak on Mondays. What you’ve never had to weigh up is how long customers can wait for an email reply. The shift planner shows you which enquiries need a same-day response. Together you check last Monday’s figures and find you could spare one person until noon. For ",
+          {
+            "text": "Analysts",
+            "href": "/profiles/analysts/"
+          },
+          ", learning to explain that trade-off can be the next step beyond forecasting."
+        ],
+        "Sometimes the conversation reveals that nobody has agreed how much authority you’ll have to act on an AI recommendation. Your manager needs to settle that before you can take responsibility for the result."
+      ]
+    },
+    {
+      "heading": "What will you teach a new recruit?",
+      "paragraphs": [
+        [
+          "In a ",
+          {
+            "text": "study of US job adverts",
+            "href": "https://hiringlab.indeed.com/2026/12/02/world-economic-forum-future-of-jobs/"
+          },
+          ", Indeed Hiring Lab found that by mid-2026, about 4% of adverts in occupations with the highest exposure to AI mentioned paid or on-the-job training. In the least exposed group, about 10% mentioned it. The researchers counted training in any subject and excluded retail and sales from this comparison. A candidate reading a vacancy may have little idea how much support they’ll get."
+        ],
+        [
+          "When you ask for AI skills, applicants have to decide ",
+          {
+            "text": "which experience to put on their CV",
+            "href": "/blog/should-you-apply-job-advert-ai-skills/"
+          },
+          ". Help them by saying which tasks a new colleague should be able to handle from day one. Explain what you’ll teach them once they join. Even someone who has used the same AI tool elsewhere will need to know what your organisation has authorised them to decide."
+        ]
+      ]
+    },
+    {
+      "heading": "When are you ready to take over?",
+      "paragraphs": [
+        [
+          "Agree who will work alongside you on the next assignment and ",
+          {
+            "text": "make time for that practice",
+            "href": "/blog/ai-training-time-practise-work/"
+          },
+          " during the working day. If you manage the team, decide what can wait while both people do this."
+        ],
+        "Before your colleague gives you their view, explain what you’d do with the AI recommendation and why. If you disagree, compare the evidence each of you used. You may have missed something they know from experience. You may also have spotted a good reason to change the way the team handles the work.",
+        "At the end of that conversation, agree which decisions you can now make on your own and which you’d like to work through together again."
+      ]
+    }
+  ],
+  "related": [
+    "ai-changes-tasks-redefine-roles",
+    "ai-training-time-practise-work"
+  ],
+  "sources": [
+    {
+      "title": "Acas, One third of employers think AI will increase productivity",
+      "url": "https://www.acas.org.uk/one-third-of-employers-think-ai-will-increase-productivity",
+      "date": "15 May 2025"
+    },
+    {
+      "title": "Svenja Gudell, Indeed Hiring Lab and the World Economic Forum: Employers Are Offering More Training, but Not for Those Who May Need It Most",
+      "url": "https://hiringlab.indeed.com/2026/12/02/world-economic-forum-future-of-jobs/",
+      "date": "2 December 2026"
+    }
+  ]
+},
+
+{
   "slug": "stand-out-job-interview-ai",
   "title": "How Can You Stand Out in a Job Interview When Everyone Can Use AI?",
   "description": "How a hiring manager can assess an AI-assisted proposal and how a candidate can stand out by explaining what would change their recommendation.",
