@@ -53,6 +53,104 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "customer-service-experience-ai-conversation-design",
+  "title": "Could Your Customer Service Experience Help Shape an AI Assistant?",
+  "description": "Could you help design the conversations an AI assistant has with customers? Use two cases from your service work to find out whether you’d enjoy it.",
+  "category": "Jobs and Careers in the AI Era",
+  "type": "Coaching",
+  "date": "2026-12-16",
+  "readTime": "3 min read",
+  "heroImage": {
+    "src": "/blog/advisor-client-question-context-v2.webp",
+    "alt": "Two people discuss a sheet of paper beside an open laptop.",
+    "width": 1584,
+    "height": 993
+  },
+  "intro": "By the time a customer reaches you, they may already have had a perfectly accurate answer from your AI assistant. What did you have to ask before you could actually help them?",
+  "profiles": [
+    "relationship-workers"
+  ],
+  "sections": [
+    {
+      "paragraphs": [
+        "If you often find yourself asking the same follow-up question, you may have spotted a way to improve the assistant. You’ve also got a starting point for finding out whether you’d enjoy designing customer conversations."
+      ]
+    },
+    {
+      "heading": "Who decides what the assistant asks next?",
+      "paragraphs": [
+        [
+          "Writing in ",
+          {
+            "text": "TechRadar Pro",
+            "href": "https://www.techradar.com/pro/uk-customer-service-cant-rely-on-ai-to-solve-all-its-problems"
+          },
+          ", James Towner of ArvatoConnect argues that UK customer service teams should look among their own advisers for people to help run AI services. He describes the work of designing conversations, building the assistant and investigating how well it serves customers once it’s in use."
+        ],
+        [
+          "For ",
+          {
+            "text": "Relationship Workers",
+            "href": "/profiles/relationship-workers/"
+          },
+          ", part of the appeal of the job may be the chance to put things right for someone. How would you feel about spending some of that time working out why other customers keep getting stuck in the same place?"
+        ],
+        "Think back to a conversation where your question changed what happened next. What did you know about the service that prompted you to ask it?",
+        "Imagine two members asking how to cancel their gym membership. The assistant explains how to give notice. You know the gym also lets members freeze their membership during a long absence, so you ask, ‘Are you planning to come back?’ One member is moving away. The other is working abroad for three months and wants to keep their current rate. You check the terms and find that a freeze would let them do that. How could the assistant offer that choice without making it harder for the first member to cancel?"
+      ]
+    },
+    {
+      "heading": "Would your question help other customers?",
+      "paragraphs": [
+        [
+          "In a ",
+          {
+            "text": "personal SWOT",
+            "href": "/framework/#personal-swot"
+          },
+          ", knowing when to ask that question could be a strength. To find out whether there’s an opportunity to use it more widely, ask who reviews conversations that end with a customer requesting an adviser. What are they trying to improve at the moment?"
+        ],
+        "If they recognise the problem you’ve spotted, ask to join their next review. Take two anonymised cases you’re allowed to share where customers made similar requests but needed different help. Show your colleague where you’d change the conversation and how each answer would affect the next step.",
+        "Together, try the question on a few more closed cases. Look for one where it would send someone the wrong way. You may find that customers have already given the assistant the information it needs. In that case, asking again could be the very thing that frustrates them.",
+        [
+          "Sometimes the best change is to ",
+          {
+            "text": "give the adviser who takes over",
+            "href": "/blog/ai-support-for-harder-cases-at-work/"
+          },
+          " the details the customer has already supplied. If you manage the team, arrange cover so the adviser can stay for the review and hear what happens to their suggestion."
+        ]
+      ]
+    },
+    {
+      "heading": "Which part would you like to do again?",
+      "paragraphs": [
+        [
+          "If you enjoyed working out how the conversation could go in different directions, ask to help design the next one. If you were more interested in why customers kept coming back, ask to work with the person who investigates repeat enquiries. Either experience can help you ",
+          {
+            "text": "choose a skill to develop",
+            "href": "/blog/which-ai-skill-learn-next-role/"
+          },
+          "."
+        ],
+        "You might also come away wanting to spend as much time as possible talking to customers. You can have a say in how the assistant works and still be the person customers turn to when they need help."
+      ]
+    }
+  ],
+  "related": [
+    "which-ai-skill-learn-next-role",
+    "ai-support-for-harder-cases-at-work"
+  ],
+  "sources": [
+    {
+      "title": "James Towner, UK customer service can’t rely on AI to solve all its problems, TechRadar Pro",
+      "date": "14 December 2026",
+      "url": "https://www.techradar.com/pro/uk-customer-service-cant-rely-on-ai-to-solve-all-its-problems"
+    }
+  ]
+},
+
+{
   "slug": "ai-job-change-employer-training",
   "title": "When AI Changes Your Job, What Should Your Employer Teach You?",
   "description": "When AI changes your responsibilities, agree what you can already handle, what your employer will teach you and when you’re ready to decide independently.",
