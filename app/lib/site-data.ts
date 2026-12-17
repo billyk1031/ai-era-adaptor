@@ -53,6 +53,99 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "freelancers-fixing-ai-generated-work",
+  "title": "Fixing AI-Generated Work Pays the Bills. What Comes Next for Freelancers?",
+  "description": "Fixing AI drafts can pay the bills, but what happens when clients need less help? How freelancers can use AI to develop their own creative work.",
+  "category": "Jobs and Careers in the AI Era",
+  "type": "Opinion",
+  "date": "2026-12-17",
+  "readTime": "3 min read",
+  "heroImage": {
+    "src": "/work-profiles/output-creators.jpg",
+    "alt": "Storyboard sketches, colour swatches and a finished landscape illustration on a designer’s desk.",
+    "width": 1254,
+    "height": 1254
+  },
+  "intro": [
+    "In 2024, a client asked Australian freelance writer and editor Kym Dunbar to revise an AI-generated article. By the time ",
+    {
+      "text": "Aaron Mok reported on her work in The Guardian",
+      "href": "https://www.theguardian.com/technology/2026/sep/02/ai-jobs-freelance-cleanup"
+    },
+    " in September 2026, cleaning up AI-generated work accounted for about 60% of her workload. Commissions to write original copy had dwindled."
+  ],
+  "profiles": [
+    "output-creators"
+  ],
+  "sections": [
+    {
+      "paragraphs": [
+        "Dunbar enjoyed turning a weak draft into something worth reading. Illustrator Todd Van Linda preferred making original work and had stopped taking AI cleanup jobs.",
+        "I can understand why spending your day fixing someone else’s AI mistakes might put you off using it yourself. But if that’s how you usually come across AI, you’re seeing it at the point where someone else has struggled with it."
+      ]
+    },
+    {
+      "heading": "What could AI do in your hands?",
+      "paragraphs": [
+        "By the time a client sends you a draft, they’ve already decided what to ask for and which ideas to keep. You might have taken the work in a different direction from the start.",
+        [
+          "That’s why I’d encourage writers, designers and other ",
+          {
+            "text": "Output Creators",
+            "href": "/profiles/output-creators/"
+          },
+          " to explore AI in their own creative work, even if they’d happily turn down another cleanup job."
+        ],
+        "In the short term, using AI to speed up routine corrections could make those commissions more worthwhile. I’d also be interested in ideas you usually have to set aside because there’s no time to try them.",
+        "Imagine you design training materials. With AI, you could turn the trickiest part of a guide into a short practice exercise and see whether new starters handle that task without asking for help.",
+        [
+          "Of course, if you spend all the time you save correcting what AI produces, you’re back where you started. I’d judge the benefit by ",
+          {
+            "text": "what changed for the audience",
+            "href": "/blog/output-creators-add-value-with-ai/"
+          },
+          "."
+        ]
+      ]
+    },
+    {
+      "heading": "What would you like clients to hire you for next?",
+      "paragraphs": [
+        "Dunbar could see much of that cleanup work disappearing as clients got better results from AI. The same technology that brought her a new source of work could take it away again.",
+        [
+          "That’s where I’d find a ",
+          {
+            "text": "personal AI-Era SWOT",
+            "href": "/framework/#personal-swot"
+          },
+          " useful. A fall in demand for repairs is a potential threat. How exposed you are depends partly on how much of your income comes from them. The opportunity may lie in a strength your clients rarely get to see because they bring you in so late."
+        ],
+        [
+          "A longer-term goal could be to ",
+          {
+            "text": "build a regular source of work",
+            "href": "/blog/ai-freelance-services-personal-swot/"
+          },
+          " around that strength. One sign of progress would be a client who used to send you a finished draft coming back with a problem they’d like you to help them solve."
+        ],
+        "If you had the chance to shape the work from the beginning, where would you bring AI in? You might give it quite a different job from the one your client gave it."
+      ]
+    }
+  ],
+  "related": [
+    "output-creators-add-value-with-ai",
+    "ai-freelance-services-personal-swot"
+  ],
+  "sources": [
+    {
+      "title": "Aaron Mok, The Guardian, ‘Freelancers are getting buried with “soulless” AI slop cleanup’",
+      "url": "https://www.theguardian.com/technology/2026/sep/02/ai-jobs-freelance-cleanup",
+      "date": "2 September 2026"
+    }
+  ]
+},
+
+{
   "slug": "customer-service-experience-ai-conversation-design",
   "title": "Could Your Customer Service Experience Help Shape an AI Assistant?",
   "description": "Could you help design the conversations an AI assistant has with customers? Use two cases from your service work to find out whether you’d enjoy it.",
