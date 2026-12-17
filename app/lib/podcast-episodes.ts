@@ -38,6 +38,10 @@ const episodes: Record<string, PodcastEpisode | undefined> = {
     audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131483074/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F65c22671-cf7c-f0d1-c1ad-7e599a8f8602.mp3',
     episodeUrl: 'https://creators.spotify.com/pod/profile/billy-kan6/episodes/When-AI-Changes-Your-Job--What-Should-Your-Employer-Teach-You-e3ub202',
   },
+  'customer-service-experience-ai-conversation-design': {
+    audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131561682/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F01dc9fc1-f077-9a77-02c0-988c310a91e2.mp3',
+    episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/Could-Your-Customer-Service-Experience-Help-Shape-an-AI-Assistant-e3udeoi',
+  },
 };
 
 export function getPodcastEpisode(slug: string) {
