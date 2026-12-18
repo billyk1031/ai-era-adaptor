@@ -42,6 +42,10 @@ const episodes: Record<string, PodcastEpisode | undefined> = {
     audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131561682/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F01dc9fc1-f077-9a77-02c0-988c310a91e2.mp3',
     episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/Could-Your-Customer-Service-Experience-Help-Shape-an-AI-Assistant-e3udeoi',
   },
+  'freelancers-fixing-ai-generated-work': {
+    audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131643998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Ffcb6606a-78fa-2433-b6bc-000e5e5bd31f.mp3',
+    episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/Fixing-AI-Generated-Work-Pays-the-Bills--What-Comes-Next-for-Freelancers-e3ufv4u',
+  },
 };
 
 export function getPodcastEpisode(slug: string) {
