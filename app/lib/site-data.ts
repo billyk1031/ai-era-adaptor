@@ -53,6 +53,107 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "ai-staff-performance-assessment",
+  "title": "How Can Employers Use AI to Assess Staff Performance Fairly?",
+  "description": "How employers can explain AI monitoring, use scores fairly in appraisals and help staff turn feedback into better work.",
+  "category": "AI Policy, Risk and Workplace Culture",
+  "type": "Knowledge / Advice",
+  "date": "2026-12-18",
+  "readTime": "3 min read",
+  "heroImage": {
+    "src": "/blog/ai-call-assessment.webp",
+    "alt": "An adviser wearing a headset points to a highlighted moment in a recorded call as she and her manager review the scores.",
+    "width": 1586,
+    "height": 992
+  },
+  "intro": "In October 2026, The Guardian reported that Co-op Legal Services was using AI to assess more than 50 aspects of each customer call. Some of the people ringing for advice have recently lost someone close to them.",
+  "profiles": [
+    "relationship-workers"
+  ],
+  "sections": [
+    {
+      "paragraphs": [
+        [
+          "Speaking to ",
+          {
+            "text": "Robert Booth at The Guardian",
+            "href": "https://www.theguardian.com/technology/2026/oct/08/co-op-legal-services-ai-customer-phone-call-surveillance"
+          },
+          ", one employee said the monitoring created a sense of distrust. Occasional checks felt very different from having every word assessed."
+        ],
+        "The Co-op said AI made it practical to review every conversation for quality and helped managers give staff more informed coaching and support. It said the decisions stayed with people.",
+        "I can see the appeal of being able to spot a recurring problem that a manager might miss in a handful of calls. I can also understand the pressure of wondering how every conversation will affect your appraisal.",
+        "That’s why I’d want an employer to answer one question up front. What happens if the AI gives my work a poor score?"
+      ]
+    },
+    {
+      "heading": "Show staff what the assessment will look like",
+      "paragraphs": [
+        [
+          "Before introducing AI monitoring, ",
+          {
+            "text": "talk to the people doing the work",
+            "href": "/blog/how-employers-should-talk-about-ai/"
+          },
+          " about the problem you’re trying to solve. Could you learn enough by reviewing a sample? If you want to assess every piece of work, explain why."
+        ],
+        "Show the team a sample assessment. Walk them through what the system records, how often it runs and which criteria it uses to score the work. Explain who can see the underlying data and the results, how long you’ll keep them and what decisions they can influence.",
+        "Ask staff which parts of their work would be hard to judge from that information. They may spot a gap in the assessment before you start using it."
+      ]
+    },
+    {
+      "heading": "Be clear about what counts towards an appraisal",
+      "paragraphs": [
+        "If you introduce AI scores for coaching alone, keep them out of formal appraisals. If you’re considering a change, discuss it with staff before it takes effect. Keep your original promise about the records you’ve already collected.",
+        "Where AI assessments do form part of performance management, I’d put a fair policy in place from the outset. It should set out the standards for each role, how much weight the AI assessment carries and what other evidence the manager will consider.",
+        [
+          "Give employees a chance to see the assessment and explain the circumstances before the manager reaches a decision. The manager should be able to explain the decision in their own words. Make clear ",
+          {
+            "text": "who can review a disputed assessment",
+            "href": "/blog/staff-challenge-ai-decisions-work/"
+          },
+          " and how to get an error corrected."
+        ]
+      ]
+    },
+    {
+      "heading": "What can you learn from your results?",
+      "paragraphs": [
+        "If you receive an AI assessment, look for a pattern you recognise in your work. Ask your manager to go through a few examples with you, including one that went well. What did you do differently, and did it make a difference to the person relying on your work?",
+        [
+          "For ",
+          {
+            "text": "Relationship Workers",
+            "href": "/profiles/relationship-workers/"
+          },
+          ", one useful clue is why customers ring back. Imagine your feedback suggests you sometimes finish a call without explaining what happens next. You and your manager listen back. You gave each caller a date, but several rang back because they were unsure who would contact whom. On the calls that went well, you’d made that clear. You decide to try the same approach on similar calls and check whether fewer people need to ring back for clarification."
+        ],
+        "Choose one thing you’d like to improve and agree what support you need. At your next meeting, bring a piece of work that shows what difference the change made. If the result improved but your score fell, that’s a good reason to look again at what the AI is measuring."
+      ]
+    },
+    {
+      "heading": "Keep the conversation open",
+      "paragraphs": [
+        "Managers need feedback too. Ask staff how being monitored affects the way they work and whether they feel under pressure to chase a higher score. Give them a way to raise concerns privately, then tell the team what you’ve changed and why.",
+        "I think open communication between employers and employees is the key to making AI monitoring work. Staff need to know how their performance is being judged, and employers need to hear when an assessment makes it harder to do a good job."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Robert Booth, ‘Dystopian’: Co-op becomes latest firm to put staff under AI surveillance, The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/oct/08/co-op-legal-services-ai-customer-phone-call-surveillance",
+      "date": "8 October 2026"
+    }
+  ],
+  "related": [
+    "how-employers-should-talk-about-ai",
+    "staff-challenge-ai-decisions-work",
+    "ai-job-change-employer-training"
+  ]
+},
+
+{
   "slug": "freelancers-fixing-ai-generated-work",
   "title": "Fixing AI-Generated Work Pays the Bills. What Comes Next for Freelancers?",
   "description": "Fixing AI drafts can pay the bills, but what happens when clients need less help? How freelancers can use AI to develop their own creative work.",
