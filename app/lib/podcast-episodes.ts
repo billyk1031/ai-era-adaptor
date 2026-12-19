@@ -46,6 +46,10 @@ const episodes: Record<string, PodcastEpisode | undefined> = {
     audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131643998/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Ffcb6606a-78fa-2433-b6bc-000e5e5bd31f.mp3',
     episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/Fixing-AI-Generated-Work-Pays-the-Bills--What-Comes-Next-for-Freelancers-e3ufv4u',
   },
+  'ai-staff-performance-assessment': {
+    audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131713475/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F962c4b15-74b6-ca08-3d3e-beded30a2a05.mp3',
+    episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/How-Can-Employers-Use-AI-to-Assess-Staff-Performance-Fairly-e3ui303',
+  },
 };
 
 export function getPodcastEpisode(slug: string) {
