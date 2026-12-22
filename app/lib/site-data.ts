@@ -53,6 +53,101 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "ai-case-notes-client-agreement",
+  "title": "When AI Writes the Case Notes, What Did the Client Actually Agree To?",
+  "description": "When AI drafts case notes and client letters, how can advisers and administrators check what the client agreed to before anyone acts?",
+  "category": "AI and Workplace Change",
+  "type": "Knowledge / Advice",
+  "date": "2026-12-22",
+  "readTime": "3 min read",
+  "heroImage": {
+    "src": "/blog/advisor-client-question-context-v2.webp",
+    "alt": "An adviser with a pen and notes beside a laptop talks through the next steps with a client.",
+    "width": 1584,
+    "height": 993
+  },
+  "intro": "At Citizens Advice Worcester and Herefordshire, advisers used AI to transcribe conversations with clients. The team also worked on a tool that could turn information from an appointment into both case notes and documents for the client. One adviser said that, at first, checking and editing the results could take longer than writing up the case the old way. As advisers worked with the supplier to improve the tool, the time it took to write up a case came down.",
+  "profiles": [
+    "professional-advisors",
+    "administrative-operators"
+  ],
+  "sections": [
+    {
+      "paragraphs": [
+        [
+          "What caught my attention in the ",
+          {
+            "text": "Money and Pensions Service report on debt advice in England",
+            "href": "https://maps.org.uk/content/dam/maps-corporate/en/our-work/debt-advice/maps-debt-advice-impact-report-2025-26.pdf#page=25"
+          },
+          " was what happened during the appointments. Eight projects reported that transcription helped advisers give clients more of their attention."
+        ],
+        "I’d take the opportunity to settle a question that can be surprisingly hard to answer once the client has left. Which parts of my advice have they decided to act on?"
+      ]
+    },
+    {
+      "heading": "Give the client a chance to correct you",
+      "paragraphs": [
+        "If AI drafts the case notes and the follow-up letter from the same conversation, both can tell exactly the same story. A suggestion the client liked could appear as a decision in both. Comparing the drafts won’t reveal the mistake.",
+        [
+          "For ",
+          {
+            "text": "Professional Advisors",
+            "href": "/profiles/professional-advisors/"
+          },
+          ", part of the ",
+          {
+            "text": "value of professional advice",
+            "href": "/blog/ai-professional-advice-client-value/"
+          },
+          " lies in understanding how a client’s circumstances affect the recommendation. The client may agree it’s a good idea and still have a reason to wait."
+        ],
+        "Before you finish, tell the client what you understand they’ve decided and what you’ll do next. Give them room to correct you. If they’re waiting for more information, agree who will get it and when you’ll speak again. Check the AI draft against that exchange while it’s fresh in your mind."
+      ]
+    },
+    {
+      "heading": "What should go on the task list?",
+      "paragraphs": [
+        [
+          "For ",
+          {
+            "text": "Administrative Operators",
+            "href": "/profiles/administrative-operators/"
+          },
+          ", a useful question when reviewing an AI-generated task is whether the person picking it up has the go-ahead to act. If a decision is still open, put the agreed follow-up on the task list and make clear what has to happen before anyone can proceed."
+        ],
+        "Imagine a training adviser recommends a workshop in March. The client says the dates look good and asks about availability. The AI puts “Book March workshop” on the task list. The administrator knows the venue charges for cancellations. She checks with the adviser, who confirms the client still needs budget approval. She asks the venue whether it can hold the dates free of charge and updates the client.",
+        [
+          "If you can’t tell what the client agreed to, take the specific question back to the adviser. If you manage the team, look at ",
+          {
+            "text": "the cases that need extra help",
+            "href": "/blog/ai-support-for-harder-cases-at-work/"
+          },
+          ". Which questions keep coming back? A small change to how advisers close a meeting could save several people the trouble of reconstructing it afterwards."
+        ],
+        "The next time you hand over a case, ask the colleague taking it on what they’ll do first. If they’re ready to carry out a recommendation the client is still considering, you’ve caught the problem while there’s time to put it right."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Money and Pensions Service, The Money and Pensions Service-Funded Debt Advice Impact Report 2025/26",
+      "url": "https://maps.org.uk/content/dam/maps-corporate/en/our-work/debt-advice/maps-debt-advice-impact-report-2025-26.pdf#page=25",
+      "date": "November 2026, page 25"
+    },
+    {
+      "title": "Christy McAleese, How innovative use of AI is improving debt advice services",
+      "url": "https://maps.org.uk/en/media-centre/financial-wellbeing-blog/2026/how-innovative-use-of-ai-is-improving-debt-advice-services",
+      "date": "Money and Pensions Service, 30 November 2026"
+    }
+  ],
+  "related": [
+    "ai-professional-advice-client-value",
+    "ai-support-for-harder-cases-at-work",
+    "ai-agent-workplace-context"
+  ]
+},
+{
   "slug": "ai-staff-performance-assessment",
   "title": "How Can Employers Use AI to Assess Staff Performance Fairly?",
   "description": "How employers can explain AI monitoring, use scores fairly in appraisals and help staff turn feedback into better work.",
