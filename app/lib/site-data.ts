@@ -53,6 +53,120 @@ export const categories = [
 
 export const articles: Article[] = [
 {
+  "slug": "what-developers-should-learn-ai-coding",
+  "title": "If AI Can Write the Code, What Should Developers Still Learn?",
+  "description": "When AI writes the code, which skills should developers learn? Use your last piece of rework to choose between writing specifications and designing software.",
+  "category": "Human Value, Skills and Leadership",
+  "type": "Opinion",
+  "date": "2026-12-23",
+  "readTime": "3 min read",
+  "heroImage": {
+    "src": "/everyday-work-audit.webp",
+    "alt": "A person sketches a workflow diagram beside a laptop.",
+    "width": 1594,
+    "height": 986
+  },
+  "intro": "When AI produces bad code, I suspect we’re often too quick to blame the technology.",
+  "profiles": [
+    "digital-builders"
+  ],
+  "sections": [
+    {
+      "paragraphs": [
+        "I think some of the companies selling these tools make software development look far too easy. They show you how to turn a few sentences into a working app. What gets far less attention is the work involved in making that app part of a system other people depend on.",
+        "If the message you take away is that anyone can now develop software, why would you think you still need to learn how to design it?"
+      ]
+    },
+    {
+      "heading": "What did we ask the AI to build?",
+      "paragraphs": [
+        [
+          "In ",
+          {
+            "text": "IEEE Spectrum",
+            "href": "https://spectrum.ieee.org/ai-code-review-software-engineers"
+          },
+          ", Amazon engineer McLaren Stanley described how an AI agent generated 25,000 lines of code using the wrong version of Swift. The specification didn’t say which version to use. Changing it afterwards produced 600 errors."
+        ],
+        "Stanley threw the code away, amended the specification and started again. He said the agent generated the code correctly in 15 minutes.",
+        [
+          "The same tool that produced the problem could do the job once it had ",
+          {
+            "text": "the information it needed",
+            "href": "/blog/ai-agent-workplace-context/"
+          },
+          ". I’d be more interested in how that requirement came to be left out than in how quickly a developer could fix 600 errors."
+        ],
+        "Of course, AI can still make mistakes when the instructions are clear. But a more capable model can also do an excellent job of building the wrong thing."
+      ]
+    },
+    {
+      "heading": "The basics I’d learn",
+      "paragraphs": [
+        [
+          "When I suggest developers go back to basics, I’d put learning to write a good functional specification ahead of learning another programming language or trying the latest coding tool. You need to understand ",
+          {
+            "text": "the business decision behind the code",
+            "href": "/blog/show-your-value-ai-assisted-developer/"
+          },
+          " well enough to say what the software should do when two requirements conflict. Often the people asking for the change have yet to agree on that themselves."
+        ],
+        "Then there’s the architecture. Where does the new behaviour belong in the existing system? That decision affects how many things you’ll need to change the next time the business changes its mind.",
+        [
+          "You’ll also need to know which tests to run and how to undo a change if it causes problems. Your team may already have guidelines for both. ",
+          {
+            "text": "Ars Technica reported",
+            "href": "https://arstechnica.com/ai/2026/08/cloudflare-open-sources-vibe-coding-platform-for-people-who-arent-coders/"
+          },
+          " that Cloudflare gave staff outside engineering the ability to build apps using AI. As use grew, the company put its engineering standards into a guide that both developers and AI agents could use to review code."
+        ],
+        "I can imagine a time when a sound design, an accurate specification and reliable automated checks give us enough confidence to release some changes without a person reviewing the code. I’d want to see how well those checks catch the failures that matter in the system concerned before I’d give up human review.",
+        "Even then, somebody has to decide whether the specification describes what people actually need. That’s where I’d invest in my career as a developer."
+      ]
+    },
+    {
+      "heading": "Where would you start?",
+      "paragraphs": [
+        [
+          "If your work fits the ADAPTOR ",
+          {
+            "text": "Digital Builders",
+            "href": "/profiles/digital-builders/"
+          },
+          " profile, think about the last AI-assisted change you had to redo. Use it to start your ",
+          {
+            "text": "Personal SWOT",
+            "href": "/framework/#personal-swot"
+          },
+          "."
+        ],
+        "Look at what you spotted yourself and where you needed someone else’s help. Which decisions do colleagues already trust you to make? As AI takes on more of the coding, look for opportunities to get involved in the decisions you usually inherit.",
+        "If architecture is where you need experience, set yourself a goal of designing one change in the next three months. Ask to join the discussion while the options are still open. Take your preferred design to the colleague who usually makes that decision and explain what would be harder to change later if you chose the alternative.",
+        "If the last piece of rework came from a misunderstanding about what users needed, I’d start earlier. Offer to write the next functional specification and agree with the people who’ll use the system how they’ll know it works.",
+        "If you usually get involved once the specification is ready, ask to be there when it’s written."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Aaron Mok, IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/ai-code-review-software-engineers",
+      "date": "8 September 2026"
+    },
+    {
+      "title": "Jeremy Hsu, Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/08/cloudflare-open-sources-vibe-coding-platform-for-people-who-arent-coders/",
+      "date": "6 August 2026"
+    }
+  ],
+  "related": [
+    "show-your-value-ai-assisted-developer",
+    "ai-agent-workplace-context",
+    "ai-coding-assistants-junior-tech-hiring"
+  ]
+},
+
+{
   "slug": "ai-case-notes-client-agreement",
   "title": "When AI Writes the Case Notes, What Did the Client Actually Agree To?",
   "description": "When AI drafts case notes and client letters, how can advisers and administrators check what the client agreed to before anyone acts?",
