@@ -50,6 +50,10 @@ const episodes: Record<string, PodcastEpisode | undefined> = {
     audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/131713475/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F962c4b15-74b6-ca08-3d3e-beded30a2a05.mp3',
     episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/How-Can-Employers-Use-AI-to-Assess-Staff-Performance-Fairly-e3ui303',
   },
+  'ai-case-notes-client-agreement': {
+    audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/132018893/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F5fa2bbbc-388d-3a55-0375-d916b61be93d.mp3',
+    episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/When-AI-Writes-the-Case-Notes--What-Did-the-Client-Actually-Agree-To-e3urd8d',
+  },
 };
 
 export function getPodcastEpisode(slug: string) {
