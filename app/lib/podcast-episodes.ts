@@ -54,6 +54,10 @@ const episodes: Record<string, PodcastEpisode | undefined> = {
     audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/132018893/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F5fa2bbbc-388d-3a55-0375-d916b61be93d.mp3',
     episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/When-AI-Writes-the-Case-Notes--What-Did-the-Client-Actually-Agree-To-e3urd8d',
   },
+  'what-developers-should-learn-ai-coding': {
+    audioUrl: 'https://anchor.fm/s/11b056a9c/podcast/play/132131628/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F8e2df90d-90e9-b641-e5c0-2af9a7c75b86.mp3',
+    episodeUrl: 'https://podcasters.spotify.com/pod/show/billy-kan6/episodes/If-AI-Can-Write-the-Code--What-Should-Developers-Still-Learn-e3uurbc',
+  },
 };
 
 export function getPodcastEpisode(slug: string) {
